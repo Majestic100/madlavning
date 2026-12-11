@@ -96,7 +96,6 @@ const opskrifter = defineCollection({
       tips: z.array(z.string()).default([]),
 
       related: z.array(z.string()).default([]),
-      seasonal: z.boolean().default(false), // vises først i forsidens karussel (styres manuelt)
     }),
 });
 

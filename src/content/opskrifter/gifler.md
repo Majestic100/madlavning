@@ -20,7 +20,6 @@ occasion: [weekend, foedselsdag, gaester]
 keywords: ["gifler", "gifler med kanel", "kanelremonce", "hjemmelavede gifler", "gærdej"]
 storage: "Giflerne kan fryses."
 freezable: true
-seasonal: true
 ingredients:
   - group: "Dej"
     items:

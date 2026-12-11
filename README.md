@@ -62,7 +62,6 @@ diet: []               # vegetarisk | vegansk | glutenfri
 keywords: [citronmåne, marcipan]
 storage: "Holder 3 dage i lufttæt dåse."
 freezable: true
-seasonal: false        # true = vises i karussellen øverst på forsiden (sæsonens opskrifter)
 ingredients:
   - group: "Dej"       # group kan være null, hvis der kun er én gruppe
     items:
@@ -88,6 +87,12 @@ Det er dét, der får portionsberegneren til at virke.
 
 Bagetips-artikler fungerer på samme måde i `src/content/bagetips/` (enklere felter — se
 de eksisterende filer).
+
+## Populære opskrifter på forsiden
+
+Karussellen øverst på forsiden viser opskrifterne i `src/data/forside.ts`, i den rækkefølge
+de står der. Skriv opskriftens filnavn uden `.md`, fx `"gifler"`. De opskrifter springes over
+i "Nyeste opskrifter", så det samme billede ikke står to gange.
 
 ## Instagram-sektionen på forsiden
 

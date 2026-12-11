@@ -12,7 +12,6 @@ cookTime: 30
 waitTime: 30
 servings: 3
 servingsUnit: "bageplader"
-seasonal: true
 category: kager
 subcategory: cookies
 diet: [vegetarisk]

@@ -20,7 +20,6 @@ occasion: [weekend, foedselsdag, hverdag]
 keywords: ["chokoladeboller", "boller med chokolade", "gærdej", "bløde boller", "fødselsdagsboller"]
 storage: "Kan fryses og lunes let, når de skal bruges."
 freezable: true
-seasonal: true
 ingredients:
   - group: null
     items:

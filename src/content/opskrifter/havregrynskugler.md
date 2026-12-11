@@ -12,7 +12,6 @@ cookTime: 0
 waitTime: 0
 servings: 20
 servingsUnit: "stk"
-seasonal: true
 category: kager
 subcategory: brownies-og-kagekugler
 diet: [vegetarisk]
