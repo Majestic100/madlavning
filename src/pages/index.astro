@@ -14,10 +14,12 @@ const alle = (await getCollection("opskrifter")).sort(
   (a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf(),
 );
 
-/* Heroens karussel: sæsonens opskrifter først (`seasonal: true` i frontmatter, spec §6),
-   derefter de nyeste. "Nyeste opskrifter" viser kun dem, der ikke allerede er i karussellen. */
-const karussel = [...alle.filter((o) => o.data.seasonal), ...alle.filter((o) => !o.data.seasonal)].slice(0, 10);
-const nyeste = alle.filter((o) => !karussel.includes(o)).slice(0, 8);
+/* Heroens karussel viser sæsonens opskrifter (`seasonal: true` i frontmatter, spec §6).
+   Er der færre end 4 markeret, fyldes den op med de nyeste, så den aldrig står tom.
+   "Nyeste opskrifter" viser altid de 8 nyeste, også selvom de står i karussellen. */
+const saeson = alle.filter((o) => o.data.seasonal);
+const karussel = saeson.length >= 4 ? saeson.slice(0, 10) : [...saeson, ...alle.filter((o) => !o.data.seasonal)].slice(0, 10);
+const nyeste = alle.slice(0, 8);
 
 const websiteJsonLd = {
   "@context": "https://schema.org",

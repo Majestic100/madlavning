@@ -62,7 +62,7 @@ diet: []               # vegetarisk | vegansk | glutenfri
 keywords: [citronmåne, marcipan]
 storage: "Holder 3 dage i lufttæt dåse."
 freezable: true
-seasonal: false        # true = vises først i karussellen øverst på forsiden
+seasonal: false        # true = vises i karussellen øverst på forsiden (sæsonens opskrifter)
 ingredients:
   - group: "Dej"       # group kan være null, hvis der kun er én gruppe
     items:
