@@ -3,6 +3,8 @@ import Layout from "../layouts/Layout.astro";
 import { breadcrumbJsonLd } from "../lib/jsonld";
 import { forfatter } from "../data/forfattere";
 import { sti } from "../lib/urls";
+import { KONTAKT } from "../data/site";
+import KontaktFormular from "../components/KontaktFormular.astro";
 
 const merve = forfatter("merve");
 const jsonld = [breadcrumbJsonLd([{ navn: "Forside", url: sti("/") }, { navn: "Kontakt", url: null }], Astro.site!.href)];
@@ -39,9 +41,12 @@ const jsonld = [breadcrumbJsonLd([{ navn: "Forside", url: sti("/") }, { navn: "K
     </p>
 
     <hr />
+    <h2 id="skriv">Skriv til mig</h2>
+    {KONTAKT.web3formsNoegle ? <KontaktFormular /> : null}
     <p>
-      Den hurtigste vej til mig er <a href={merve.instagram} rel="me noopener">Instagram</a>.
-      <!-- TODO: Indsæt Merves kontakt-e-mail her, når den er klar. -->
+      {KONTAKT.web3formsNoegle ? "Du kan også skrive direkte til " : "Skriv direkte til "}
+      <a href={`mailto:${KONTAKT.email}`}>{KONTAKT.email}</a> eller find mig på{" "}
+      <a href={merve.instagram} rel="me noopener">Instagram</a>.
     </p>
   </div>
 </Layout>

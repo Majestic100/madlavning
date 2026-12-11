@@ -12,7 +12,6 @@ cookTime: 30
 waitTime: 0
 servings: 24
 servingsUnit: "stk"
-seasonal: true
 category: desserter
 diet: [vegetarisk]
 season: [vinter]

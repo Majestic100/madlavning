@@ -96,30 +96,7 @@ const opskrifter = defineCollection({
       tips: z.array(z.string()).default([]),
 
       related: z.array(z.string()).default([]),
-      seasonal: z.boolean().default(false), // vises først i forsidens karussel (styres manuelt)
     }),
 });
 
-/** Bagetips er artikler, ikke opskrifter — egen, enklere model. */
-const bagetips = defineCollection({
-  loader: glob({ pattern: "*.md", base: "./src/content/bagetips" }),
-  schema: ({ image }) =>
-    z.object({
-      title: z.string().min(3),
-      seoTitle: z.string().max(70).optional(),
-      metaDescription: z.string().min(50).max(155),
-      excerpt: z.string().min(20).max(220),
-      publishedAt: z.date(),
-      updatedAt: z.date().optional(),
-      author: z.string().default("merve"),
-      image: z.object({
-        src: image(),
-        alt: z.string().min(5),
-        credit: z.string().nullable().default(null),
-      }),
-      keywords: z.array(z.string()).min(1),
-      readingTime: z.number().int().positive(), // minutter
-    }),
-});
-
-export const collections = { opskrifter, bagetips };
+export const collections = { opskrifter };

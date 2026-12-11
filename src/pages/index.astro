@@ -9,16 +9,19 @@ import HeroKarussel from "../components/HeroKarussel.astro";
 import { TIDS_INTERVALLER, aktivTid, tidsInterval } from "../lib/tid.mjs";
 import { sti } from "../lib/urls";
 import { SITE } from "../data/site";
+import { POPULAERE_OPSKRIFTER } from "../data/forside";
 
 const alle = (await getCollection("opskrifter")).sort(
   (a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf(),
 );
 
-/* Heroens karussel viser sæsonens opskrifter (`seasonal: true` i frontmatter, spec §6).
-   Er der færre end 4 markeret, fyldes den op med de nyeste, så den aldrig står tom.
-   "Nyeste opskrifter" viser altid de 8 nyeste, også selvom de står i karussellen. */
-const saeson = alle.filter((o) => o.data.seasonal);
-const karussel = saeson.length >= 4 ? saeson.slice(0, 10) : [...saeson, ...alle.filter((o) => !o.data.seasonal)].slice(0, 10);
+/* "Populære opskrifter" (karussellen) vælges i src/data/forside.ts, i den rækkefølge der står dér.
+   "Nyeste opskrifter" viser altid de 8 senest udgivne, også dem der står i karussellen. */
+const karussel = POPULAERE_OPSKRIFTER.map((id) => {
+  const o = alle.find((x) => x.id === id);
+  if (!o) throw new Error(`Populære opskrifter: "${id}" findes ikke i src/content/opskrifter/.`);
+  return o;
+});
 const nyeste = alle.slice(0, 8);
 
 const websiteJsonLd = {
@@ -51,7 +54,7 @@ for (const o of alle) {
   />
 
   <!-- 2: Nyeste opskrifter -->
-  <section class="sektion">
+  <section class="sektion sektion-nyeste">
     <div class="wrap">
       <div class="sektion-hoved">
         <div>

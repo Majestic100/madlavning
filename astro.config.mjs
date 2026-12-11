@@ -52,6 +52,11 @@ const GAMLE_ADRESSER = {
   // Opskrifter, der hedder noget andet her end på den gamle side
   "/l/havresnack": `${B}/opskrifter/havre-peanut-snickers/`,
   "/l/kanelgifler": `${B}/opskrifter/gifler/`,
+  // Bagetips er fjernet; gamle links sendes til opskriftsoversigten
+  "/bagetips": `${B}/opskrifter/`,
+  "/bagetips/gaer-guide": `${B}/opskrifter/`,
+  "/bagetips/derfor-skal-dejen-aeltes": `${B}/opskrifter/`,
+  "/bagetips/din-ovn-lyver": `${B}/opskrifter/`,
   ...Object.fromEntries(
     readdirSync(new URL("./src/content/opskrifter", import.meta.url))
       .filter((f) => f.endsWith(".md"))
@@ -65,7 +70,7 @@ export default defineConfig({
   site: SITE,
   base: BASE,
   trailingSlash: "ignore",
-  integrations: [instagramBilleder(), sitemap()],
+  integrations: [instagramBilleder(), sitemap({ filter: (side) => !side.includes("/kontakt/tak/") })],
   // Gotham ligger lokalt (src/assets/fonts) som woff2, beskåret til latinske tegn.
   // Medium dækker 500–650 og Bold 651–900, så de eksisterende vægte i CSS rammer rigtigt.
   // Astro laver selv en metrik-tilpasset reservefont, så teksten ikke hopper, når Gotham loader.

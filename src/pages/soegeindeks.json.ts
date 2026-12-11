@@ -10,7 +10,6 @@ export const GET: APIRoute = async () => {
   const opskrifter = (await getCollection("opskrifter")).sort(
     (a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf(),
   );
-  const bagetips = await getCollection("bagetips");
 
   const poster = await Promise.all([
     ...opskrifter.map(async (o) => {
@@ -26,21 +25,6 @@ export const GET: APIRoute = async () => {
         tid: formatMinutter(totalTid(d)),
         ingredienser: d.ingredients.flatMap((g) => g.items.map((i) => i.name)).join(" "),
         noegleord: [...d.keywords, ...d.diet, ...d.occasion, underkategoriAf(d.category, d.subcategory)?.navn ?? ""].join(" "),
-      };
-    }),
-    ...bagetips.map(async (t) => {
-      const d = t.data;
-      const billede = await getImage({ src: d.image.src, width: 640, height: 480, fit: "cover" });
-      return {
-        titel: d.title,
-        url: `${base}/bagetips/${t.id}/`,
-        kategori: "Bagetips",
-        resume: d.excerpt,
-        billede: billede.src,
-        alt: d.image.alt,
-        tid: `${d.readingTime} min læsning`,
-        ingredienser: "",
-        noegleord: d.keywords.join(" "),
       };
     }),
   ]);

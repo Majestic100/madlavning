@@ -1,7 +1,7 @@
 # Merve — madblog
 
 Statisk madblog bygget med [Astro](https://astro.build): opskrifter på bagværk, kager,
-desserter, snacks og pizza plus bagetips-guides. Udgives automatisk via GitHub Pages.
+desserter, snacks og pizza. Udgives automatisk via GitHub Pages.
 
 **Designet efter `madsite-spec.md`-principperne:** hurtig, ren opskriftsside uden
 reklamestøj, alt indhold gratis, personligt brand synligt på hver side, og fuld Recipe/BreadcrumbList/FAQ JSON-LD til Google.
@@ -62,7 +62,6 @@ diet: []               # vegetarisk | vegansk | glutenfri
 keywords: [citronmåne, marcipan]
 storage: "Holder 3 dage i lufttæt dåse."
 freezable: true
-seasonal: false        # true = vises i karussellen øverst på forsiden (sæsonens opskrifter)
 ingredients:
   - group: "Dej"       # group kan være null, hvis der kun er én gruppe
     items:
@@ -86,8 +85,11 @@ Din personlige intro i markdown — hvorfor betyder retten noget for dig?
 `g, kg, dl, ml, l, tsk, spsk, stk, fed, knivspids, bundt, dåse, kvist`.
 Det er dét, der får portionsberegneren til at virke.
 
-Bagetips-artikler fungerer på samme måde i `src/content/bagetips/` (enklere felter — se
-de eksisterende filer).
+## Populære opskrifter på forsiden
+
+Karussellen øverst på forsiden viser opskrifterne i `src/data/forside.ts`, i den rækkefølge
+de står der. Skriv opskriftens filnavn uden `.md`, fx `"gifler"`. "Nyeste opskrifter" viser
+altid de 8 senest udgivne opskrifter, uanset hvad der står i karussellen.
 
 ## Instagram-sektionen på forsiden
 
@@ -144,7 +146,6 @@ Hver fil har et `instagram:`-link til det oprindelige opslag.
 
 - **Fotos til Instagram-opskrifterne:** Udskift coverbillederne med rigtige fotos.
 - **Udledte felter:** Tjek tider og portioner på de importerede opskrifter (se ovenfor).
-- **Fotos til bagetips:** Billederne i `src/assets/bagetips/` er stadig pladsholdere.
 - **Kontakt-e-mail:** Indsæt på `src/pages/kontakt.astro`, når den er klar.
 
 ## Kvalitetskrav (håndhæves af CI)
@@ -157,7 +158,6 @@ Performance 90 · Accessibility 95 · SEO 100. Målt ved denne version: 99 / 100
 ```
 src/
 ├── content/opskrifter/   ← opskrifterne (én .md-fil pr. opskrift)
-├── content/bagetips/     ← guides/artikler
 ├── assets/opskrifter/    ← opskriftsfotos (matcher filnavne)
 ├── data/                 ← sitetekster, forfattere, kategoritekster/FAQ
 ├── components/           ← byggeklodser (kort, header, footer …)

@@ -70,7 +70,7 @@ export async function getStaticPaths() {
   };
 
   listeStier(alle, null, "/opskrifter/");
-  for (const kat of KATEGORIER.filter((k) => !k.erArtikler)) {
+  for (const kat of KATEGORIER) {
     const iKategori = alle.filter((o) => o.data.category === kat.slug);
     listeStier(iKategori, kat, `/opskrifter/${kat.slug}/`);
     for (const u of underkategorierAf(kat.slug)) {
