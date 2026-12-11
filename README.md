@@ -15,21 +15,14 @@ npm test           # unit-tests af mængde- og tidsformatering
 npm run build      # produktion → dist/
 ```
 
-## Sådan udgiver du (én gang)
+## Sådan udgiver du
 
-1. Merge denne branch til `main`.
-2. Gå til **Settings → Pages** i GitHub-repoet og sæt **Source** til **GitHub Actions**.
-3. Hvert push til `main` bygger og udgiver nu automatisk.
+Sitet udgives på **[https://merveholck.dk](https://merveholck.dk)** via GitHub Pages.
+Workflowet `.github/workflows/deploy.yml` bygger ved push til `main`, hver 3. time og når det startes manuelt.
 
-Siden lander på `https://<brugernavn>.github.io/madlavning/`.
+Apex-domænet er den kanoniske adresse. `www.merveholck.dk` peger på GitHub Pages og videresendes til apex. `public/CNAME` indeholder derfor `merveholck.dk`. Workflowet ser filen og bygger med `https://merveholck.dk` og base `/`, så kanoniske links, sitemap, RSS og de gamle adresser lander på roden af domænet.
 
-### Eget domæne (merveholck.dk)
-
-1. Opret filen `public/CNAME` med én linje: `www.merveholck.dk`
-2. Sæt en CNAME-record hos domæneudbyderen: `www` → `<brugernavn>.github.io`
-3. Under **Settings → Pages** skrives domænet i **Custom domain** (og slå *Enforce HTTPS* til).
-
-Workflowet opdager selv CNAME-filen og bygger med de rigtige URL'er.
+DNS peger allerede rigtigt: A-records for apex til GitHub Pages, og `www` som CNAME til `<brugernavn>.github.io`. Under **Settings → Pages** er custom domain `merveholck.dk` med *Enforce HTTPS*, og source er **GitHub Actions**.
 
 ## Sådan tilføjer du en opskrift
 
@@ -99,14 +92,16 @@ de eksisterende filer).
 Sektionen viser Merves 6 seneste opslag og opdaterer sig selv. Den henter dem fra et gratis
 feed hos [Behold](https://behold.so), når siden bygges (`src/lib/instagram.ts`).
 
-- Billederne hentes og komprimeres under byggeriet og ligger på siden selv. Besøgende henter
-  intet fra Instagram eller Behold, så der sættes ingen cookies, og siden forbliver hurtig.
+- Billederne hentes og komprimeres under byggeriet (`src/lib/instagram-hent.mjs`) og ligger på siden selv.
+  Besøgende henter intet fra Instagram eller Behold, så der sættes ingen cookies, og siden forbliver hurtig.
 - Reels og karruseller får et lille ikon i hjørnet. Alle opslag linker til Instagram.
 - Siden bygges om hver 3. time (`schedule` i `.github/workflows/deploy.yml`), så nye opslag
   og antal følgere kommer med inden for et par timer. Vil du se et nyt opslag med det samme: Actions → "Byg og udgiv" →
   "Run workflow".
-- Er Behold nede, bygges siden alligevel. Sektionen viser så kun "Følg med"-knappen.
-- Feedet styres på behold.so. Laves det om, skal `BEHOLD_FEED_URL` i `src/lib/instagram.ts`
+- Fejler feedet eller et billede (Behold nede, eller `behold.pictures` svarer 403), bruges den gemte kopi i
+  `src/data/instagram-cache/`. Bygget fejler ikke, og der logges en advarsel. Mangler kopien også, vises kun
+  "Følg med"-knappen. Kopien opdateres ikke af sig selv, så et almindeligt build ikke ændrer git.
+- Feedet styres på behold.so. Laves det om, skal `BEHOLD_FEED_URL` i `src/lib/instagram-hent.mjs`
   opdateres.
 - GitHub sætter natlige kørsler på pause, hvis der ikke har været aktivitet i repoet i 60 dage.
   Så kommer der en mail fra GitHub, og den kan slås til igen under Actions.
@@ -124,8 +119,7 @@ originalbilleder. Merves egne tekster er bevaret ordret, og kun åbenlyse tastef
 - **Intervaller:** "550-575 g hvedemel" skrives som `amount: 550, amountMax: 575`. Begge tal
   skaleres med portionsvælgeren.
 - **Gamle adresser:** `/l/<slug>/`, `/blog-opskrifter/` og `/om-mig/` sender videre til de nye
-  sider (`redirects` i `astro.config.mjs`). Det er vigtigt, når merveholck.dk flyttes hertil,
-  så Google-placeringer og delte links bliver ved med at virke.
+  sider (`redirects` i `astro.config.mjs`), så links fra den gamle side bliver ved med at virke på merveholck.dk.
 - **Snurrer med smør** er nu med, hentet fra Instagram-opslaget med den fulde opskrift.
 
 ## Opskrifter fra Instagram

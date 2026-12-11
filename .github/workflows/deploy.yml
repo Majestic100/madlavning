@@ -37,11 +37,12 @@ jobs:
       - name: Kør tests
         run: npm test
 
+      # public/CNAME er apex-domænet (merveholck.dk). www videresendes af GitHub Pages.
       - name: Bestem site-URL (eget domæne via public/CNAME, ellers github.io)
         id: mal
         run: |
           if [ -f public/CNAME ]; then
-            echo "site_url=https://$(cat public/CNAME)" >> "$GITHUB_OUTPUT"
+            echo "site_url=https://$(tr -d '[:space:]' < public/CNAME)" >> "$GITHUB_OUTPUT"
             echo "base_path=/" >> "$GITHUB_OUTPUT"
           else
             echo "site_url=https://${GITHUB_REPOSITORY_OWNER,,}.github.io" >> "$GITHUB_OUTPUT"
