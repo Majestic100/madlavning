@@ -18,7 +18,7 @@ diet: [vegetarisk]
 season: [efteraar, vinter]
 occasion: [weekend, hverdag]
 keywords: ["kanelsneglecookies", "cookies med kanel", "kanelsnegl", "remonce", "brunet smør", "småkager"]
-seasonal: true
+seasonal: false
 ingredients:
   - group: "Cookiedej"
     items:

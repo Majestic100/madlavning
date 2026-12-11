@@ -18,7 +18,7 @@ season: [efteraar]
 occasion: [hverdag]
 keywords: ["granola", "chunky granola", "granola med kanel", "hjemmelavet granola", "morgenmad", "snack"]
 storage: "Opbevares i en tætsluttende beholder."
-seasonal: true
+seasonal: false
 ingredients:
   - group: null
     items:

@@ -19,7 +19,7 @@ season: [efteraar]
 occasion: [gaester, weekend]
 keywords: ["gammeldags æblekage", "æblekage", "æblegrød", "æblekagerasp", "dansk dessert", "efterårsdessert"]
 storage: "Æblegrøden kan fryses. Saml kagen lige før servering, så raspen holder sig sprød."
-seasonal: true
+seasonal: false
 ingredients:
   - group: "Æblegrød"
     items:
