@@ -322,6 +322,15 @@ hr { border: 0; border-top: 1px solid var(--linje); margin: 2.5rem 0; }
 }
 .karussel-pile { display: flex; justify-content: center; gap: .6rem; margin-top: .4rem; }
 .karussel-pile[hidden] { display: none; }
+/* Telefoner: karussellen swipes med fingeren, så pilene skjules, og luften ned til næste sektion strammes op. */
+@media (max-width: 640px) and (hover: none) {
+  .karussel-pile { display: none; }
+}
+@media (max-width: 640px) {
+  .hero-karussel { padding-bottom: .5rem; }
+  .karussel-spor { padding-bottom: .25rem; }
+  .sektion-nyeste { padding-top: 1.75rem; }
+}
 .karussel-pil {
   display: inline-grid; place-items: center; width: 44px; height: 44px; padding: 0;
   border: 1px solid var(--linje); border-radius: 999px; background: var(--papir); color: var(--espresso);
