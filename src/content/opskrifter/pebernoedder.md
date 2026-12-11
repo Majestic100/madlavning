@@ -6,7 +6,7 @@ publishedAt: 2026-11-22
 author: merve
 image:
   src: ../../assets/opskrifter/pebernoedder.jpg
-  alt: "En håndfuld hjemmebagte pebernødder over en juleserviet"
+  alt: "Julekagedåse fyldt med hjemmebagte pebernødder på en juledug"
 prepTime: 40
 cookTime: 30
 waitTime: 30
