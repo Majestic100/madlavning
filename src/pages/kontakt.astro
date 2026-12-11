@@ -44,8 +44,9 @@ const jsonld = [breadcrumbJsonLd([{ navn: "Forside", url: sti("/") }, { navn: "K
     <h2 id="skriv">Skriv til mig</h2>
     {KONTAKT.web3formsNoegle ? <KontaktFormular /> : null}
     <p>
-      Du kan også skrive direkte til <a href={`mailto:${KONTAKT.email}`}>{KONTAKT.email}</a> eller
-      finde mig på <a href={merve.instagram} rel="me noopener">Instagram</a>.
+      {KONTAKT.web3formsNoegle ? "Du kan også skrive direkte til " : "Skriv direkte til "}
+      <a href={`mailto:${KONTAKT.email}`}>{KONTAKT.email}</a> eller find mig på{" "}
+      <a href={merve.instagram} rel="me noopener">Instagram</a>.
     </p>
   </div>
 </Layout>
