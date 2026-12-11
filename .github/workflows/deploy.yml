@@ -41,7 +41,9 @@ jobs:
         id: mal
         run: |
           if [ -f public/CNAME ]; then
-            echo "site_url=https://$(cat public/CNAME)" >> "$GITHUB_OUTPUT"
+            # Apex (merveholck.dk). www peger videre hertil og styres af GitHub Pages.
+            domaene=$(tr -d '[:space:]' < public/CNAME)
+            echo "site_url=https://${domaene}" >> "$GITHUB_OUTPUT"
             echo "base_path=/" >> "$GITHUB_OUTPUT"
           else
             echo "site_url=https://${GITHUB_REPOSITORY_OWNER,,}.github.io" >> "$GITHUB_OUTPUT"

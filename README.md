@@ -15,21 +15,16 @@ npm test           # unit-tests af mængde- og tidsformatering
 npm run build      # produktion → dist/
 ```
 
-## Sådan udgiver du (én gang)
+## Udgivelse
 
-1. Merge denne branch til `main`.
-2. Gå til **Settings → Pages** i GitHub-repoet og sæt **Source** til **GitHub Actions**.
-3. Hvert push til `main` bygger og udgiver nu automatisk.
+Hvert push til `main` bygger og udgiver via GitHub Actions (`.github/workflows/deploy.yml`).
+Siden ligger på **https://merveholck.dk/** (apex, uden www). `www.merveholck.dk` sender videre til apex; det klarer GitHub Pages.
 
-Siden lander på `https://<brugernavn>.github.io/madlavning/`.
+`public/CNAME` indeholder `merveholck.dk`. Workflowet læser filen og bygger med
+`https://merveholck.dk` og base `/`, så kanoniske URL'er, sitemap og deling peger på domæneroden.
+Uden filen falder buildet tilbage til `https://<bruger>.github.io/<repo>/`.
 
-### Eget domæne (merveholck.dk)
-
-1. Opret filen `public/CNAME` med én linje: `www.merveholck.dk`
-2. Sæt en CNAME-record hos domæneudbyderen: `www` → `<brugernavn>.github.io`
-3. Under **Settings → Pages** skrives domænet i **Custom domain** (og slå *Enforce HTTPS* til).
-
-Workflowet opdager selv CNAME-filen og bygger med de rigtige URL'er.
+DNS og Pages-domænet er sat uden for repoet: A-records på apex, og www som CNAME til `<bruger>.github.io`.
 
 ## Sådan tilføjer du en opskrift
 
@@ -99,13 +94,18 @@ de eksisterende filer).
 Sektionen viser Merves 6 seneste opslag og opdaterer sig selv. Den henter dem fra et gratis
 feed hos [Behold](https://behold.so), når siden bygges (`src/lib/instagram.ts`).
 
-- Billederne hentes og komprimeres under byggeriet og ligger på siden selv. Besøgende henter
+- Billederne hentes under byggeriet og lægges på siden som webp. Besøgende henter
   intet fra Instagram eller Behold, så der sættes ingen cookies, og siden forbliver hurtig.
 - Reels og karruseller får et lille ikon i hjørnet. Alle opslag linker til Instagram.
 - Siden bygges om hver 3. time (`schedule` i `.github/workflows/deploy.yml`), så nye opslag
   og antal følgere kommer med inden for et par timer. Vil du se et nyt opslag med det samme: Actions → "Byg og udgiv" →
   "Run workflow".
-- Er Behold nede, bygges siden alligevel. Sektionen viser så kun "Følg med"-knappen.
+- Behold-billeder kan svare 403 (det skete i det planlagte build 11. dec 2026, og Astro
+  stoppede buildet). Buildet prøver så opslagets billed-URL fra Instagram og til sidst de
+  gemte kopier i `src/data/instagram-cache/`. Er feedet også nede, bruges samme kopi.
+  Der logges en advarsel, og buildet fortsætter. Sektionen bliver stående; mangler alt,
+  vises kun "Følg med".
+- `npm run instagram-cache` opdaterer den gemte kopi, når du vil have en nyere reserve.
 - Feedet styres på behold.so. Laves det om, skal `BEHOLD_FEED_URL` i `src/lib/instagram.ts`
   opdateres.
 - GitHub sætter natlige kørsler på pause, hvis der ikke har været aktivitet i repoet i 60 dage.
