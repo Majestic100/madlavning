@@ -91,8 +91,8 @@ de eksisterende filer).
 ## Populære opskrifter på forsiden
 
 Karussellen øverst på forsiden viser opskrifterne i `src/data/forside.ts`, i den rækkefølge
-de står der. Skriv opskriftens filnavn uden `.md`, fx `"gifler"`. De opskrifter springes over
-i "Nyeste opskrifter", så det samme billede ikke står to gange.
+de står der. Skriv opskriftens filnavn uden `.md`, fx `"gifler"`. "Nyeste opskrifter" viser
+altid de 8 senest udgivne opskrifter, uanset hvad der står i karussellen.
 
 ## Instagram-sektionen på forsiden
 

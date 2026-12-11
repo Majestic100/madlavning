@@ -16,13 +16,13 @@ const alle = (await getCollection("opskrifter")).sort(
 );
 
 /* "Populære opskrifter" (karussellen) vælges i src/data/forside.ts, i den rækkefølge der står dér.
-   "Nyeste opskrifter" springer dem over, så det samme billede ikke står to gange. */
+   "Nyeste opskrifter" viser altid de 8 senest udgivne, også dem der står i karussellen. */
 const karussel = POPULAERE_OPSKRIFTER.map((id) => {
   const o = alle.find((x) => x.id === id);
   if (!o) throw new Error(`Populære opskrifter: "${id}" findes ikke i src/content/opskrifter/.`);
   return o;
 });
-const nyeste = alle.filter((o) => !karussel.includes(o)).slice(0, 8);
+const nyeste = alle.slice(0, 8);
 
 const websiteJsonLd = {
   "@context": "https://schema.org",
