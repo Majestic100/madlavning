@@ -2,12 +2,25 @@
 import { defineConfig, fontProviders } from "astro/config";
 import sitemap from "@astrojs/sitemap";
 import { readdirSync } from "node:fs";
+import { forberedInstagram } from "./src/lib/instagram-hent.mjs";
 
-// Deploy-mål styres af workflowet:
-//  - Uden eget domæne (GitHub Pages projekt-side): SITE_URL=https://<bruger>.github.io  BASE_PATH=/madlavning
-//  - Med eget domæne (public/CNAME):               SITE_URL=https://www.merveholck.dk   BASE_PATH=/
-const SITE = process.env.SITE_URL || "http://localhost:4321";
+// Kanonisk adresse er apex https://merveholck.dk med base /.
+// Workflowet sætter SITE_URL og BASE_PATH ud fra public/CNAME (merveholck.dk).
+// Uden de variabler bygger `npm run build` til samme domæne.
+const SITE = process.env.SITE_URL || "https://merveholck.dk";
 const BASE = process.env.BASE_PATH || "/";
+
+/** public/ skal være fyldt, før Vite kopierer den til dist. */
+function instagramBilleder() {
+  const forbered = () => forberedInstagram();
+  return {
+    name: "instagram-billeder",
+    hooks: {
+      "astro:build:start": forbered,
+      "astro:server:start": forbered,
+    },
+  };
+}
 
 /** Interne links i markdown-indhold ("/opskrifter/…") skal respektere BASE_PATH. */
 function rehypeBasePrefix() {
@@ -52,7 +65,7 @@ export default defineConfig({
   site: SITE,
   base: BASE,
   trailingSlash: "ignore",
-  integrations: [sitemap()],
+  integrations: [instagramBilleder(), sitemap()],
   // Gotham ligger lokalt (src/assets/fonts) som woff2, beskåret til latinske tegn.
   // Medium dækker 500–650 og Bold 651–900, så de eksisterende vægte i CSS rammer rigtigt.
   // Astro laver selv en metrik-tilpasset reservefont, så teksten ikke hopper, når Gotham loader.
@@ -75,12 +88,9 @@ export default defineConfig({
   ],
   image: {
     // Placeholder-billederne er genereret lokalt; rigtige fotos behandles på samme måde.
+    // Instagram-billeder hentes i instagram-hent.mjs og lægges i public/instagram,
+    // så et 403 fra Behold ikke går gennem Astros fjern-billeder (det fejler buildet).
     responsiveStyles: true,
-    // Instagram-billeder fra Behold hentes ved build og lægges på siden selv.
-    remotePatterns: [
-      { protocol: "https", hostname: "behold.pictures" },
-      { protocol: "https", hostname: "**.behold.pictures" },
-    ],
   },
   build: {
     inlineStylesheets: "auto",

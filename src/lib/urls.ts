@@ -1,4 +1,4 @@
-/** Alle interne links går gennem denne, så BASE_PATH (GitHub Pages projekt-side) altid respekteres. */
+/** Alle interne links går gennem denne, så BASE_PATH altid respekteres. */
 export function sti(path: string): string {
   const base = import.meta.env.BASE_URL.replace(/\/$/, "");
   return `${base}${path.startsWith("/") ? path : `/${path}`}`;
