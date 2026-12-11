@@ -52,6 +52,11 @@ const GAMLE_ADRESSER = {
   // Opskrifter, der hedder noget andet her end på den gamle side
   "/l/havresnack": `${B}/opskrifter/havre-peanut-snickers/`,
   "/l/kanelgifler": `${B}/opskrifter/gifler/`,
+  // Bagetips er fjernet; gamle links sendes til opskriftsoversigten
+  "/bagetips": `${B}/opskrifter/`,
+  "/bagetips/gaer-guide": `${B}/opskrifter/`,
+  "/bagetips/derfor-skal-dejen-aeltes": `${B}/opskrifter/`,
+  "/bagetips/din-ovn-lyver": `${B}/opskrifter/`,
   ...Object.fromEntries(
     readdirSync(new URL("./src/content/opskrifter", import.meta.url))
       .filter((f) => f.endsWith(".md"))

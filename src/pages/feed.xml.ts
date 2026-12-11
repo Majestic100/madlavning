@@ -6,12 +6,10 @@ import { SITE } from "../data/site";
 export const GET: APIRoute = async (context) => {
   const base = import.meta.env.BASE_URL.replace(/\/$/, "");
   const opskrifter = await getCollection("opskrifter");
-  const bagetips = await getCollection("bagetips");
 
-  const poster = [
-    ...opskrifter.map((o) => ({ ...o, url: `${base}/opskrifter/${o.id}/` })),
-    ...bagetips.map((t) => ({ ...t, url: `${base}/bagetips/${t.id}/` })),
-  ].sort((a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf());
+  const poster = opskrifter
+    .map((o) => ({ ...o, url: `${base}/opskrifter/${o.id}/` }))
+    .sort((a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf());
 
   return rss({
     title: SITE.titel,

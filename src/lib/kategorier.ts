@@ -1,11 +1,10 @@
-/** Kategorierne fra briefet — Bagetips er artikler og har sin egen collection. */
+/** Kategorierne fra briefet. */
 export interface Kategori {
   slug: string;
   navn: string;
   kortNavn: string;
   /** Bruges i menu/kort. De lange SEO-tekster ligger i src/data/kategoritekster.ts */
   tagline: string;
-  erArtikler?: boolean;
 }
 
 export const KATEGORIER: Kategori[] = [
@@ -14,7 +13,6 @@ export const KATEGORIER: Kategori[] = [
   { slug: "kager",     navn: "Kager",     kortNavn: "Kager",     tagline: "Fra hverdagskage til fødselsdag" },
   { slug: "snacks",    navn: "Snacks",    kortNavn: "Snacks",    tagline: "Små sager til hyggen" },
   { slug: "pizza",     navn: "Pizza",     kortNavn: "Pizza",     tagline: "Dej, der fortjener tålmodighed" },
-  { slug: "bagetips",  navn: "Bagetips",  kortNavn: "Bagetips",  tagline: "Teknik og tommelfingerregler", erArtikler: true },
 ];
 
 /** Underkategorier vises i dropdown-menuen og har egne sider, fx /opskrifter/bagvaerk/surdej/.

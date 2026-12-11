@@ -135,30 +135,4 @@ export const KATEGORITEKSTER: Record<string, KategoriTekst> = {
       },
     ],
   },
-  bagetips: {
-    intro: [
-      "Bagetips er sidens værktøjskasse med korte forklaringer på, hvorfor dej opfører sig, som den gør, og hvad du gør, når den ikke gør det. Det er teknikken bag opskrifterne samlet ét sted, skrevet så du kan bruge det med melede fingre.",
-      "Læs dem, når noget er gået galt, eller helst lidt før.",
-    ],
-    blokke: [
-      {
-        overskrift: "Forstå hvorfor, og opskrifterne bliver nemmere",
-        tekst: "En opskrift fortæller dig, hvad du skal gøre. Ved du også hvorfor, kan du redde situationen, når virkeligheden afviger, fordi køkkenet er koldere, eller gæsterne kommer en time tidligere. Guiderne er korte med vilje, så du kan læse dem, mens dejen hviler.",
-      },
-    ],
-    faq: [
-      {
-        spoergsmaal: "Hvor skal jeg starte, hvis jeg er ny i bagning?",
-        svar: "Læs guiden om gær, og bag så gulerodsbollerne. Dejen er nem at arbejde med, og undervejs lærer du de vaner, alt andet bagværk bygger på.",
-      },
-      {
-        spoergsmaal: "Hvorfor er alle opskrifter i gram og ikke deciliter?",
-        svar: "Fordi en deciliter mel kan veje alt fra 55 til 75 gram, alt efter hvor hårdt melet er pakket. Den forskel er nok til at ødelægge en kage. En køkkenvægt fjerner gætteriet, og du slipper for at vaske målebægre op.",
-      },
-      {
-        spoergsmaal: "Kan jeg foreslå et emne til et bagetip?",
-        svar: "Meget gerne. Skriv til mig via kontaktsiden eller Instagram.",
-      },
-    ],
-  },
 };

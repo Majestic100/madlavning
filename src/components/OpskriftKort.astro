@@ -4,11 +4,11 @@ import { Image } from "astro:assets";
 import Ikon from "./Ikon.astro";
 import { kategoriAfSlug } from "../lib/kategorier";
 import { formatMinutter, totalTid, aktivTid, tidsInterval } from "../lib/tid.mjs";
-import { opskriftSti, kategoriSti, bagetipSti } from "../lib/urls";
+import { opskriftSti, kategoriSti } from "../lib/urls";
 import type { CollectionEntry } from "astro:content";
 
 interface Props {
-  post: CollectionEntry<"opskrifter"> | CollectionEntry<"bagetips">;
+  post: CollectionEntry<"opskrifter">;
   stor?: boolean;
   doven?: boolean;
   /** Kort i forsidens karussel: mindre billede i samme 3:4-format som de almindelige kort. */
@@ -18,19 +18,15 @@ interface Props {
   /** fetchpriority="high" til et billede, der er LCP (første kort i forsidens karussel). */
   prioritet?: boolean;
   visKategori?: boolean;
-  visResume?: boolean;
 }
-const { post, stor = false, doven = true, staaende = false, prioritet = false, ekstra = false, visKategori = true, visResume = false } = Astro.props;
+const { post, stor = false, doven = true, staaende = false, prioritet = false, ekstra = false, visKategori = true } = Astro.props;
 
-const erOpskrift = post.collection === "opskrifter";
-const d: any = post.data;
-const url = erOpskrift ? opskriftSti(post.id) : bagetipSti(post.id);
-const kat = erOpskrift ? kategoriAfSlug(d.category) : kategoriAfSlug("bagetips");
+const d = post.data;
+const url = opskriftSti(post.id);
+const kat = kategoriAfSlug(d.category);
 
 /** Filterdata til klientside-filtrering på kategorisider. */
-const filterData = erOpskrift
-  ? { "data-tid": tidsInterval(aktivTid(d)).id, "data-diaet": d.diet.join(" ") }
-  : {};
+const filterData = { "data-tid": tidsInterval(aktivTid(d)).id, "data-diaet": d.diet.join(" ") };
 ---
 <li class:list={["kort", { "kort-stor": stor, "kort-staaende": staaende }]} {...filterData} data-ekstra={ekstra ? "" : undefined} hidden={ekstra}>
   <div class="kort-billede">
@@ -49,12 +45,7 @@ const filterData = erOpskrift
     {visKategori && <a class="kort-kat" href={kategoriSti(kat.slug)}>{kat.navn}</a>}
   </div>
   <h3><a href={url}>{d.title}</a></h3>
-  {visResume && <p class="kort-resume">{d.excerpt}</p>}
   <p class="kort-meta">
-    {erOpskrift ? (
-      <span><Ikon navn="ur" />{formatMinutter(totalTid(d))}</span>
-    ) : (
-      <span><Ikon navn="ur" />{d.readingTime} min læsning</span>
-    )}
+    <span><Ikon navn="ur" />{formatMinutter(totalTid(d))}</span>
   </p>
 </li>

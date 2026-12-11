@@ -1,7 +1,7 @@
 /**
  * Genererer brandede pladsholderbilleder (1600×1200, 4:3) for alt indhold,
  * der endnu ikke har et rigtigt foto. Læg et rigtigt foto med samme filnavn
- * i src/assets/opskrifter/ (eller .../bagetips/), så vinder det — scriptet
+ * i src/assets/opskrifter/, så vinder det — scriptet
  * overskriver aldrig eksisterende filer.
  *
  *   npm run billeder
@@ -74,7 +74,6 @@ async function lavTil(indholdsDir, billedDir) {
 }
 
 await lavTil("src/content/opskrifter", "src/assets/opskrifter");
-await lavTil("src/content/bagetips", "src/assets/bagetips");
 
 // Portræt af Merve (kvadratisk) + standard delebillede
 const portraet = "src/assets/img/merve-portraet.jpg";

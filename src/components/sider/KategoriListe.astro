@@ -9,7 +9,7 @@ import { TIDS_INTERVALLER, aktivTid, tidsInterval } from "../../lib/tid.mjs";
 import { breadcrumbJsonLd, faqJsonLd } from "../../lib/jsonld";
 import { sti, kategoriSti, underkategoriSti } from "../../lib/urls";
 
-type Post = CollectionEntry<"opskrifter"> | CollectionEntry<"bagetips">;
+type Post = CollectionEntry<"opskrifter">;
 
 interface Props {
   /** null = "Alle opskrifter" */
@@ -38,7 +38,6 @@ const browserTitel =
 /* De lange kategoritekster (intro, blokke, FAQ) hører kun til selve kategorisiden. */
 const tekst = kategori && !underkategori ? KATEGORITEKSTER[kategori.slug] : null;
 const underkategorier = kategori ? underkategorierAf(kategori.slug) : [];
-const erOpskrifter = !kategori?.erArtikler;
 
 /* Filtertællere (kun opskrifter) tæller hele kategorien, ikke kun den viste side. */
 const opskrifter = allePosts.filter((p): p is CollectionEntry<"opskrifter"> => p.collection === "opskrifter");
@@ -86,7 +85,7 @@ if (tekst?.faq.length) jsonld.push(faqJsonLd(tekst.faq));
       <p class="oejenbryn">
         {underkategori && kategori
           ? <a href={kategoriSti(kategori.slug)}>{kategori.navn}</a>
-          : kategori ? (kategori.erArtikler ? "Guides" : "Kategori") : `${posts.length} opskrifter`}
+          : kategori ? "Kategori" : `${posts.length} opskrifter`}
       </p>
       <h1>{titel}</h1>
       <div class="intro">
@@ -116,7 +115,7 @@ if (tekst?.faq.length) jsonld.push(faqJsonLd(tekst.faq));
         </nav>
       )}
 
-      {erOpskrifter && opskrifter.length > 1 && (
+      {opskrifter.length > 1 && (
         <div class="filter-raekke" data-filtre data-side={side} data-basis={basePath}>
           <span class="filter-label">Aktiv tid</span>
           {TIDS_INTERVALLER.filter((i) => (tidTal.get(i.id) ?? 0) > 0).map((i) => (
@@ -139,7 +138,7 @@ if (tekst?.faq.length) jsonld.push(faqJsonLd(tekst.faq));
     <h2 class="sr-only">{underkategori ? `Alle opskrifter på ${underkategori.navn.toLowerCase()}` : kategori ? `Alle ${kategori.navn.toLowerCase()}` : "Opskrifterne"}</h2>
     {posts.length > 0 ? (
       <ul class="kort-net" data-kort-net>
-        {kortPaaSiden.map((p, i) => <OpskriftKort post={p} doven={i > 2} ekstra={i >= posts.length} visKategori={!kategori} visResume={!!kategori?.erArtikler} />)}
+        {kortPaaSiden.map((p, i) => <OpskriftKort post={p} doven={i > 2} ekstra={i >= posts.length} visKategori={!kategori} />)}
       </ul>
     ) : (
       <p class="tom-besked">Der er ikke lagt noget op her endnu. Kig forbi igen om lidt.</p>
@@ -192,9 +191,8 @@ if (tekst?.faq.length) jsonld.push(faqJsonLd(tekst.faq));
 
   </div>
 
-  {erOpskrifter && (
-    <script>
-      import "../../scripts/kategori.ts";
-    </script>
-  )}
+  <script>
+    import "../../scripts/kategori.ts";
+  </script>
+
 </Layout>

@@ -247,10 +247,6 @@ hr { border: 0; border-top: 1px solid var(--linje); margin: 2.5rem 0; }
 .kort-meta { margin-top: auto; display: flex; flex-wrap: wrap; gap: .35rem .9rem; font-size: .8rem; color: var(--tekst-svag); }
 .kort-meta span { display: inline-flex; align-items: center; gap: .32rem; }
 .kort-meta svg { width: 14px; height: 14px; }
-.kort-resume {
-  font-size: .93rem; color: var(--tekst-daemp); margin: 0 0 .7rem;
-  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
-}
 
 .kort-stor { grid-column: span 2; }
 .kort-stor .kort-billede { aspect-ratio: 16 / 10; }
