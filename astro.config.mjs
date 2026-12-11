@@ -70,7 +70,7 @@ export default defineConfig({
   site: SITE,
   base: BASE,
   trailingSlash: "ignore",
-  integrations: [instagramBilleder(), sitemap()],
+  integrations: [instagramBilleder(), sitemap({ filter: (side) => !side.includes("/kontakt/tak/") })],
   // Gotham ligger lokalt (src/assets/fonts) som woff2, beskåret til latinske tegn.
   // Medium dækker 500–650 og Bold 651–900, så de eksisterende vægte i CSS rammer rigtigt.
   // Astro laver selv en metrik-tilpasset reservefont, så teksten ikke hopper, når Gotham loader.

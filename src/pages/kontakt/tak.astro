@@ -1,0 +1,14 @@
+---
+/** Vises, når kontaktformularen er sendt uden JavaScript (Web3Forms sender hertil bagefter). */
+import Layout from "../../layouts/Layout.astro";
+import { sti } from "../../lib/urls";
+---
+<Layout titel="Tak for din besked" beskrivelse="Din besked er sendt til Merve.">
+  <div class="side-top">
+    <div class="wrap-laes">
+      <p class="oejenbryn">Kontakt</p>
+      <h1>Tak for din besked</h1>
+      <div class="intro"><p>Jeg vender tilbage hurtigst muligt. Imens kan du kigge på <a href={sti("/opskrifter/")}>opskrifterne</a>.</p></div>
+    </div>
+  </div>
+</Layout>

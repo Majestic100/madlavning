@@ -1,0 +1,71 @@
+---
+/** Kontaktformular via Web3Forms. Virker uden JavaScript (almindelig POST med redirect);
+ *  med JavaScript sendes den i baggrunden, og svaret vises på siden. */
+import { KONTAKT } from "../data/site";
+import { sti } from "../lib/urls";
+
+const takUrl = new URL(sti("/kontakt/tak/"), Astro.site).href;
+---
+<form class="kontakt-formular" action="https://api.web3forms.com/submit" method="POST" data-kontakt>
+  <input type="hidden" name="access_key" value={KONTAKT.web3formsNoegle} />
+  <input type="hidden" name="subject" value="Ny besked fra merveholck.dk" />
+  <input type="hidden" name="from_name" value="merveholck.dk" />
+  <input type="hidden" name="redirect" value={takUrl} />
+  <!-- Fælde til spam-robotter: feltet er skjult for mennesker og skal være tomt. -->
+  <input type="checkbox" name="botcheck" class="sr-only" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+  <div class="felt">
+    <label for="kf-navn">Navn</label>
+    <input id="kf-navn" name="name" type="text" autocomplete="name" required maxlength="100" />
+  </div>
+  <div class="felt">
+    <label for="kf-email">E-mail</label>
+    <input id="kf-email" name="email" type="email" autocomplete="email" required maxlength="200" />
+  </div>
+  <div class="felt">
+    <label for="kf-emne">Hvad drejer det sig om?</label>
+    <select id="kf-emne" name="emne">
+      <option>Spørgsmål til en opskrift</option>
+      <option>Samarbejde</option>
+      <option>Brug af opskrifter og billeder</option>
+      <option>Andet</option>
+    </select>
+  </div>
+  <div class="felt">
+    <label for="kf-besked">Besked</label>
+    <textarea id="kf-besked" name="message" rows="7" required maxlength="5000"></textarea>
+  </div>
+  <p class="kontakt-note">
+    Din besked sendes til mig via tjenesten Web3Forms. Læs mere i <a href={sti("/privatlivspolitik/")}>privatlivspolitikken</a>.
+  </p>
+  <button class="knap knap-primaer" type="submit">Send besked</button>
+  <p class="kontakt-status" role="status" aria-live="polite" data-kontakt-status></p>
+</form>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>("[data-kontakt]");
+  const status = document.querySelector<HTMLElement>("[data-kontakt-status]");
+  form?.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const knap = form.querySelector<HTMLButtonElement>("button[type=submit]")!;
+    knap.disabled = true;
+    if (status) status.textContent = "Sender …";
+    try {
+      const data = Object.fromEntries(new FormData(form));
+      delete (data as Record<string, unknown>).redirect;
+      const svar = await fetch(form.action, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify(data),
+      });
+      const json = await svar.json().catch(() => ({}));
+      if (!svar.ok || !json.success) throw new Error(json.message || "Ukendt fejl");
+      form.reset();
+      if (status) status.textContent = "Tak for din besked! Jeg vender tilbage hurtigst muligt.";
+    } catch {
+      if (status) status.textContent = "Beskeden kunne ikke sendes. Prøv igen, eller skriv direkte til kontakt@merveholck.dk.";
+    } finally {
+      knap.disabled = false;
+    }
+  });
+</script>
