@@ -2,11 +2,14 @@
 import { defineConfig, fontProviders } from "astro/config";
 import sitemap from "@astrojs/sitemap";
 import { readdirSync } from "node:fs";
+import { forberedInstagram } from "./src/lib/instagram-hent.mjs";
 
-// Deploy-mål styres af workflowet:
-//  - Uden eget domæne (GitHub Pages projekt-side): SITE_URL=https://<bruger>.github.io  BASE_PATH=/madlavning
-//  - Med eget domæne (public/CNAME):               SITE_URL=https://www.merveholck.dk   BASE_PATH=/
-const SITE = process.env.SITE_URL || "http://localhost:4321";
+// Kanonisk adresse er apex https://merveholck.dk (base "/").
+// Workflowet sætter SITE_URL og BASE_PATH ud fra public/CNAME.
+// Mangler filen, falder det tilbage til github.io med repo-navnet som base.
+await forberedInstagram();
+
+const SITE = process.env.SITE_URL || "https://merveholck.dk";
 const BASE = process.env.BASE_PATH || "/";
 
 /** Interne links i markdown-indhold ("/opskrifter/…") skal respektere BASE_PATH. */
@@ -74,13 +77,9 @@ export default defineConfig({
     },
   ],
   image: {
-    // Placeholder-billederne er genereret lokalt; rigtige fotos behandles på samme måde.
+    // Opskriftsfotos ligger lokalt. Instagram-billeder hentes i instagram-hent.mjs
+    // og lægges i public/, så Astro ikke selv skal hente behold.pictures.
     responsiveStyles: true,
-    // Instagram-billeder fra Behold hentes ved build og lægges på siden selv.
-    remotePatterns: [
-      { protocol: "https", hostname: "behold.pictures" },
-      { protocol: "https", hostname: "**.behold.pictures" },
-    ],
   },
   build: {
     inlineStylesheets: "auto",

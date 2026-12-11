@@ -1,12 +1,12 @@
 ---
 /**
- * Instagram-sektion med Merves seneste opslag, hentet fra Behold ved build
- * (se src/lib/instagram.ts). Billederne ligger på siden selv, og hvert kort
- * linker til opslaget på Instagram. Reels og karruseller får et lille ikon.
+ * Instagram-sektion med Merves seneste opslag. Billederne er hentet ved build
+ * og ligger på siden selv (se src/lib/instagram-hent.mjs). Hvert kort linker til
+ * opslaget på Instagram. Reels og karruseller får et lille ikon.
  */
-import { Image } from "astro:assets";
 import Ikon from "./Ikon.astro";
 import { hentInstagram } from "../lib/instagram";
+import { sti } from "../lib/urls";
 import { forfatter } from "../data/forfattere";
 
 const merve = forfatter("merve");
@@ -31,9 +31,8 @@ const foelgere = feed.foelgere ? new Intl.NumberFormat("da-DK").format(feed.foel
         <li>
           <a class="ig-kort" href={o.link} rel="noopener" target="_blank"
              aria-label={`${o.type === "video" ? "Se reelen" : "Se opslaget"} på Instagram${o.tekst ? `: ${o.tekst}` : ""}`}>
-            <Image src={o.billede} alt={o.alt} width={o.bredde} height={o.hoejde}
-                   widths={[240, 360, 480]} sizes="(max-width: 900px) 33vw, 190px"
-                   format="webp" loading="lazy" decoding="async" />
+            <img src={sti(o.billede)} alt={o.alt} width={o.bredde} height={o.hoejde}
+                 loading="lazy" decoding="async" />
             {o.type !== "billede" && (
               <span class="ig-type" aria-hidden="true">
                 <Ikon navn={o.type === "video" ? "afspil" : "karrusel"} />

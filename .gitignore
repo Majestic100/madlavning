@@ -4,3 +4,6 @@ dist/
 .DS_Store
 *.log
 .lighthouseci/
+# Genereres ved build (se src/lib/instagram-hent.mjs). Den gemte kopi ligger i src/data/instagram-cache/.
+public/instagram/
+src/generated/
