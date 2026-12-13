@@ -44,7 +44,10 @@ const aar = new Date().getFullYear();
 
     <div class="footer-bund">
       <span>© {aar} {merve.navn}. Alle opskrifter og billeder er mine egne.</span>
-      <a href={sti("/privatlivspolitik/")}>Privatlivspolitik</a>
+      <span class="footer-links">
+        <a href={sti("/privatlivspolitik/")}>Privatlivspolitik</a>
+        <button type="button" class="footer-cookieknap" data-cookie-indstillinger hidden>Cookie-indstillinger</button>
+      </span>
     </div>
   </div>
 </footer>

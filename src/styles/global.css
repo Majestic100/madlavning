@@ -648,6 +648,24 @@ mark { background: #F6E7D8; color: inherit; padding: 0 .12em; border-radius: 2px
 .sociale svg { width: 18px; height: 18px; }
 .footer-bund { border-top: 1px solid var(--linje-blod); padding-top: 1.4rem; display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; font-size: .83rem; color: var(--tekst-svag); }
 .footer-bund a { color: var(--tekst-svag); }
+.footer-links { display: inline-flex; gap: 1.2rem; flex-wrap: wrap; }
+.footer-cookieknap { font: inherit; color: var(--tekst-svag); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; }
+.footer-cookieknap[hidden] { display: none; }
+
+/* ---------- Cookiebanner ---------- */
+
+.cookiebanner {
+  position: fixed; z-index: 200; left: 1rem; right: 1rem; bottom: 1rem;
+  max-width: 640px; margin-inline: auto;
+  background: var(--papir); border: 1px solid var(--linje); border-radius: var(--kant);
+  box-shadow: var(--skygge-loft); padding: 1.1rem 1.2rem;
+}
+.cookiebanner[hidden] { display: none; }
+.cookiebanner p { margin: 0 0 .9rem; font-size: .9rem; color: var(--tekst); }
+.cookiebanner a { color: var(--karamel-tekst); }
+.cookiebanner-knapper { display: flex; gap: .6rem; flex-wrap: wrap; justify-content: flex-end; }
+.cookiebanner-knapper .knap { flex: 1 1 8rem; }
+@media print { .cookiebanner { display: none !important; } }
 
 /* ---------- Cooking mode ---------- */
 
