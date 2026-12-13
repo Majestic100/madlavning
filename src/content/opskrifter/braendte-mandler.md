@@ -1,7 +1,7 @@
 ---
 title: "Brændte mandler"
-metaDescription: "Nemme brændte mandler på panden med kun fire ingredienser: mandler, sukker, vaniljesukker og vand. Klar på cirka 20 minutter."
-excerpt: "Brændte mandler på panden med kun fire ingredienser. Sukkeret krystalliserer og lægger sig om mandlerne, præcis som fra julemarkedet."
+metaDescription: "Nemme brændte mandler på panden med kun fem ingredienser: mandler, sukker, vaniljesukker, vand og et nip salt. Klar på cirka 20 minutter."
+excerpt: "Brændte mandler på panden med kun fem ingredienser. Sukkeret krystalliserer og lægger sig om mandlerne, præcis som fra julemarkedet."
 publishedAt: 2026-12-13
 author: merve
 image:
@@ -26,6 +26,7 @@ ingredients:
       - { amount: 150, unit: "g", name: "sukker" }
       - { amount: 1, unit: "tsk", name: "vaniljesukker" }
       - { amount: 0.5, unit: "dl", name: "vand" }
+      - { amount: 1, unit: "knivspids", name: "salt" }
 instructions:
   - group: null
     steps:
@@ -38,6 +39,6 @@ related: [pebernoedder, havregrynskugler, romkugler]
 
 Brændte mandler hører julen til. Duften, når sukkeret begynder at karamellisere på panden, er ren julestemning, og de er nemmere at lave selv, end man skulle tro.
 
-Opskriften kræver kun fire ingredienser og en pande, og så er de klar på cirka 20 minutter. Vil du give dem en anden smag, kan du fx tilsætte kanel eller lakrids.
+Opskriften kræver kun fem ingredienser og en pande, og så er de klar på cirka 20 minutter. Vil du give dem en anden smag, kan du fx tilsætte kanel eller lakrids.
 
 Herhjemme holder brændte mandler ikke ret længe, fordi de er så gode. Hvis du kan nå at gemme nogle, skal de opbevares i en lufttæt beholder.
