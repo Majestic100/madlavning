@@ -30,7 +30,8 @@ instructions:
     steps:
       - text: "Kom alle ingredienser på en pande, og varm det op ved middel varme under omrøring."
       - text: "Lad det simre, indtil vandet er fordampet, og sukkeret krystalliserer og samler sig om mandlerne. Rør i det ofte."
-      - text: "Hæld mandlerne ud på et stykke bagepapir, og lad dem køle af."
+      - text: "Nu sænker du blusset til lav varme og rører konstant, indtil sukkeret begynder at karamellisere let omkring mandlerne. Det må endelig ikke smelte helt, da mandlerne så bliver alt for hårde at spise."
+      - text: "Hæld mandlerne ud på bagepapir, og afkøl dem helt."
 related: [pebernoedder, havregrynskugler, romkugler]
 ---
 
