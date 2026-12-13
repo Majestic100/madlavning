@@ -15,3 +15,11 @@ export const KONTAKT = {
   email: "kontakt@merveholck.dk",
   web3formsNoegle: "",
 } as const;
+
+/**
+ * Google Analytics 4. Målingen indlæses først, når den besøgende har sagt ja i
+ * cookiebanneret (src/components/Cookiebanner.astro). Tom streng = ingen måling og intet banner.
+ */
+export const STATISTIK = {
+  gaMaaleId: "G-FSJEY08QB1",
+} as const;

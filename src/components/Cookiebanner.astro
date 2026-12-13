@@ -1,0 +1,19 @@
+---
+import { STATISTIK } from "../data/site";
+import { sti } from "../lib/urls";
+---
+{STATISTIK.gaMaaleId && (
+  <section id="cookiebanner" class="cookiebanner" aria-label="Cookies" data-ga-id={STATISTIK.gaMaaleId} hidden>
+    <div class="cookiebanner-indhold">
+      <p>
+        Må jeg tælle dit besøg med Google Analytics? Det sætter cookies, så jeg kan se, hvilke
+        opskrifter der bliver læst. Jeg bruger det kun til statistik, aldrig til reklamer.{" "}
+        <a href={sti("/privatlivspolitik/")}>Læs mere</a>
+      </p>
+      <div class="cookiebanner-knapper">
+        <button type="button" class="knap knap-linje" data-samtykke="nej">Nej tak</button>
+        <button type="button" class="knap knap-linje" data-samtykke="ja">Ja tak</button>
+      </div>
+    </div>
+  </section>
+)}

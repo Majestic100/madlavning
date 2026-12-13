@@ -166,3 +166,11 @@ src/
 ├── scripts/              ← klient-JS (skalering, filtre, søgning, cooking mode)
 └── lib/                  ← delt logik (mængder, tid, JSON-LD) + tests i tests/
 ```
+
+## Statistik (Google Analytics)
+
+Siden måler besøg med Google Analytics 4 (måle-id i `STATISTIK` i `src/data/site.ts`).
+Målingen indlæses først, når den besøgende trykker "Ja tak" i cookiebanneret
+(`src/components/Cookiebanner.astro` og `src/scripts/samtykke.ts`). Valget gemmes i browseren,
+og "Cookie-indstillinger" i footeren åbner banneret igen. Sættes måle-id'et til en tom streng,
+forsvinder både måling og banner. Husk at rette privatlivspolitikken, hvis målingen ændres.
