@@ -17,6 +17,7 @@ subcategory: null
 diet: [vegansk, glutenfri]
 season: [vinter]
 occasion: [jul]
+storage: "Opbevares i en lufttæt beholder."
 keywords: ["brændte mandler", "brændte mandler på panden", "hjemmelavede brændte mandler", "julegodter", "nem julegodt"]
 ingredients:
   - group: null
@@ -37,4 +38,6 @@ related: [pebernoedder, havregrynskugler, romkugler]
 
 Brændte mandler hører julen til. Duften, når sukkeret begynder at karamellisere på panden, er ren julestemning, og de er nemmere at lave selv, end man skulle tro.
 
-Opskriften kræver kun fire ingredienser og en pande, og så er de klar på cirka 20 minutter.
+Opskriften kræver kun fire ingredienser og en pande, og så er de klar på cirka 20 minutter. Vil du give dem en anden smag, kan du fx tilsætte kanel eller lakrids.
+
+Herhjemme holder brændte mandler ikke ret længe, fordi de er så gode. Hvis du kan nå at gemme nogle, skal de opbevares i en lufttæt beholder.
