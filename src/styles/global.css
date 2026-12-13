@@ -661,7 +661,7 @@ mark { background: #F6E7D8; color: inherit; padding: 0 .12em; border-radius: 2px
   box-shadow: var(--skygge-loft); padding: 1.1rem 1.2rem;
 }
 .cookiebanner[hidden] { display: none; }
-.cookiebanner p { margin: 0 0 .9rem; font-size: .9rem; color: var(--tekst); }
+.cookiebanner p { margin: 0 0 .9rem; font-size: .85rem; color: var(--tekst); }
 .cookiebanner a { color: var(--karamel-tekst); }
 .cookiebanner-knapper { display: flex; gap: .6rem; flex-wrap: wrap; justify-content: flex-end; }
 .cookiebanner-knapper .knap { flex: 1 1 8rem; }
