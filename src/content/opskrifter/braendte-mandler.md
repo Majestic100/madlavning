@@ -6,7 +6,7 @@ publishedAt: 2026-12-13
 author: merve
 image:
   src: ../../assets/opskrifter/braendte-mandler.jpg
-  alt: "Mandler der simrer i boblende sukkerlage på en pande"
+  alt: "Brændte mandler med sprød, krystalliseret sukkerskal i en glasskål på en juledug"
 prepTime: 5
 cookTime: 15
 waitTime: 0
