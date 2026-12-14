@@ -113,6 +113,22 @@ feed hos [Behold](https://behold.so), når siden bygges (`src/lib/instagram.ts`)
 - GitHub sætter natlige kørsler på pause, hvis der ikke har været aktivitet i repoet i 60 dage.
   Så kommer der en mail fra GitHub, og den kan slås til igen under Actions.
 
+## Feedback-værktøj (noter til Claude)
+
+Tilføj `?feedback` til en adresse, fx `https://merveholck.dk/?feedback`. Så kommer en lille
+værktøjslinje nederst til højre, og den bliver ved på tværs af sider, indtil du trykker ×
+(eller åbner en side med `?feedback=fra`).
+
+1. Tryk **✎ Vælg** og klik på det element, det handler om. Links og knapper reagerer ikke, mens du vælger.
+2. Brug **↑ Større** / **↓ Mindre** (eller Alt+pil op/ned), hvis det er hele kortet og ikke bare titlen.
+3. Skriv noten og gem (⌘/Ctrl+Enter). Noten får en rød nummerpin på siden.
+4. Saml noter på så mange sider, du vil. Tryk **Kopiér** og indsæt teksten i chatten med Claude.
+
+Hver note kommer med side, element og tekst, placering ("`li.kort` nr. 2 af 8 i `ul.kort-net`,
+nr. 2 fra venstre i sin række"), nærmeste overskrift, CSS-selector og viewport-størrelse.
+Noterne ligger kun i din egen browser (localStorage). Almindelige besøgende henter ikke
+`public/feedback.js`; kun et par hundrede bytes loader-kode i `Layout.astro`.
+
 ## Opskrifter fra den gamle merveholck.dk
 
 De 21 opskrifter er hentet fra den gamle Webnode-side med tekst, ingredienser, trin og

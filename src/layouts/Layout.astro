@@ -76,5 +76,15 @@ const ogUrl = new URL(ogBillede ?? standardOg.src, Astro.site).href;
       import "../scripts/site.ts";
       import "../scripts/samtykke.ts";
     </script>
+    {/* Feedback-værktøj (public/feedback.js): hentes kun efter ?feedback i adressen. */}
+    <script is:inline define:vars={{ feedbackSti: sti("/feedback.js") }}>
+      try {
+        if (/[?&]feedback\b/.test(location.search) || localStorage.getItem("feedback-til")) {
+          const s = document.createElement("script");
+          s.src = feedbackSti;
+          document.body.append(s);
+        }
+      } catch {}
+    </script>
   </body>
 </html>
