@@ -37,7 +37,7 @@ instructions:
 related: [pebernoedder, romkugler, surdejsaebleskiver, proteinaebleskiver]
 ---
 
-Brændte mandler hører julen til. Duften, når sukkeret begynder at karamellisere på panden, er ren julestemning, og de er nemmere at lave selv, end man skulle tro.
+Brændte mandler hører julen til. Duften, når sukkeret begynder at karamellisere på panden, er ren julestemning, og de er nemmere at lave selv, end man skulle tro. De passer perfekt på julebordet sammen med [pebernødder](/opskrifter/pebernoedder/) og [romkugler](/opskrifter/romkugler/).
 
 Opskriften kræver kun fem ingredienser og en pande, og så er de klar på cirka 20 minutter. Vil du give dem en anden smag, kan du fx tilsætte kanel eller lakrids.
 

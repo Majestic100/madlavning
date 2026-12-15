@@ -67,7 +67,7 @@ instructions:
 related: [brioche-blabaer, briocheboller-med-cheesecake-og-hindbaer, brioche-banan-saltkaramel]
 ---
 
-De lækreste boller med cheesecake, æbler og karamel. De her bløde boller er en kæmpe favorit herhjemme, og vi har efterhånden lavet dem med mange slags fyld. Denne udgave er SÅ lækker med karamelliserede æbler, den dejlige smag af kanel og den lækreste karamel.
+De lækreste boller med cheesecake, æbler og karamel. De her bløde boller er en kæmpe favorit herhjemme, og vi har efterhånden lavet dem med mange slags fyld, bl.a. [blåbær](/opskrifter/brioche-blabaer/) og [hindbær](/opskrifter/briocheboller-med-cheesecake-og-hindbaer/). Denne udgave er SÅ lækker med karamelliserede æbler, den dejlige smag af kanel og den lækreste karamel.
 
 Lad dig ikke skræmme af de mange processer. Hvis du følger min opskrift punkt for punkt, så er den rimelig overskuelig at gå til. Jeg forbereder nemlig alt fyldet mens dejen hæver.
 
@@ -78,5 +78,3 @@ Hvis du har lyst til at prøve flere slags fyld, så kan jeg anbefale at lave en
 Du kan også sagtens udskifte cheesecake med mazarinmasse i stedet.
 
 Bollerne kan fryses, og blot lunes let efter optøning, så er de så gode som friskbagte. Du kan evt. drysse dem med lidt flormelis, hvis de skal se rigtig bageragtige ud. :)
-
-Prøv også versionen med [blåbær](/opskrifter/brioche-blabaer/) eller [hindbær](/opskrifter/briocheboller-med-cheesecake-og-hindbaer/).

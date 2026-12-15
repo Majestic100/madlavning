@@ -41,12 +41,10 @@ related: [surdejsbroed-med-sesam, kanelsnegl-surdejsbroed, surdejspandekager, su
 
 Der er noget helt særligt ved at bage sit eget surdejsbrød – og når man tilføjer store stykker mørk chokolade, bliver det svært at stoppe ved én skive. Her deler jeg min opskrift på surdejsbrød med mørk chokolade, som smager helt fantastisk. Det er et brød med sprød skorpe, luftig krumme og lige den rette balance mellem surdejens syrlighed og chokoladens dybe sødme.
 
-Herhjemme spiser vi det med et godt lag ægte smør.
+Herhjemme spiser vi det med et godt lag ægte smør. Har du surdej i overskud, kan du bruge den i mine [surdejspandekager](/opskrifter/surdejspandekager/) eller [surdejsæbleskiver](/opskrifter/surdejsaebleskiver/).
 
 Jeg bruger Callebaut 811 chokolade i mit brød, men det smager helt sikkert også godt med andet chokolade. Mangler at prøve det med lysere chokolade :)
 
 Jeg har granitskærver i bunden af min ovn, som får 1 dl vand under bagning, men andet form for damp kan sikkert også fungere fint.
 
 God fornøjelse :)
-
-Har du surdej i overskud? Så brug resterne i mine [surdejspandekager](/opskrifter/surdejspandekager/) eller [surdejsæbleskiver](/opskrifter/surdejsaebleskiver/).

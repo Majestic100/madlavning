@@ -52,4 +52,4 @@ related: [citronmarengs-smaakager, lemoncurd-med-timian, brownie]
 
 Elsker du klassiske s'mores? Så vent lige, til du prøver den her version. Den er perfekt til gæster og meget nemmere at servere.
 
-Herhjemme blev den i den grad godkendt af vores gæster. Sprød bund, intens chokolade og luftig marengs er den bedste kombination.
+Herhjemme blev den i den grad godkendt af vores gæster. Sprød bund, intens chokolade og luftig marengs er den bedste kombination. Er du til marengs, så prøv også mine [småkager med lemoncurd og marengs](/opskrifter/citronmarengs-smaakager/).

@@ -45,6 +45,6 @@ tips:
 related: [pandekager, bananpandekager, surdejspandekager, citronpandekager-med-birkes]
 ---
 
-Pandekager er bare altid et hit. Jeg kender i hvert fald ikke nogen, som ikke kan lide pandekager.
+[Pandekager](/opskrifter/pandekager/) er bare altid et hit. Jeg kender i hvert fald ikke nogen, som ikke kan lide pandekager.
 
 Den her version med kakao er virkelig lækker som dessertpandekager, fyldt med vaniljeis eller banan, flødeskum og chokoladesauce.

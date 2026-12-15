@@ -52,8 +52,6 @@ instructions:
 related: [tiramisu, dadelkugler-kaffe, jordbaerdessert-i-glas]
 ---
 
-Min mand gav den her dessert et stort thumbs up. Det er den lækreste friske udgave af tiramisu, og hele familien har godkendt den.
+Min mand gav den her dessert et stort thumbs up. Det er den lækreste friske udgave af [tiramisu](/opskrifter/tiramisu/), og hele familien har godkendt den.
 
 Jeg lavede den første gang til min svigermors fødselsdag, og den blev godkendt med det samme.
-
-Elsker du kaffesmag? Så prøv også mine [dadelkugler med kaffe](/opskrifter/dadelkugler-kaffe/) – perfekte til eftermiddagskaffen.

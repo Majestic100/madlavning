@@ -39,6 +39,4 @@ Der er en helt særlig magi ved napolitansk inspirerede pizzaer, hvor den luftig
 
 Denne opskrift på pizzadej er udviklet med fokus på netop den følelse. Dejen er enkel, men resultatet er imponerende: en smagfuld, elastisk dej, der er nem at arbejde med, og som bager til en bund med perfekt balance mellem sprødhed og blødhed. Med god tid til hævning og få, men kvalitetsrige ingredienser, bliver hver bid fyldt med den karakteristiske napolitanske smag, der gør hjemmelavet pizza til noget helt særligt.
 
-Hvis du ligesom mig, elsker pizza, så MÅ du prøve denne opskrift.
-
-Brug dejen til min [hvidløgspizza](/opskrifter/hvidlogspizza/) eller [Big Mac pizza](/opskrifter/bigmac/).
+Hvis du ligesom mig, elsker pizza, så MÅ du prøve denne opskrift. Den er perfekt til min [hvidløgspizza](/opskrifter/hvidlogspizza/) og [Big Mac pizza](/opskrifter/bigmac/).

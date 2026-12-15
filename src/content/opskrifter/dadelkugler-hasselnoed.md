@@ -43,4 +43,4 @@ related: [dadelkugler-kaffe, dadel-snickers, havre-peanut-snickers, kernecookies
 
 De smager og dufter lidt som nutella på grund af de ristede hasselnødder, og så er de bare så flotte med den grønne farve.
 
-Det her var tredje afsnit af Sundere Søndag. Kuglerne er lækre i madpakken eller som en eftermiddagssnack.
+Det her var tredje afsnit af Sundere Søndag. Elsker du kaffesmag, så prøv også mine [dadelkugler med kaffe](/opskrifter/dadelkugler-kaffe/). Kuglerne er lækre i madpakken eller som en eftermiddagssnack.

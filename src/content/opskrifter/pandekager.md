@@ -44,8 +44,6 @@ Jeg ELSKER pandekager. Det er noget jeg har lavet utrolig meget af, lige siden j
 
 De egner sig både til hyggelige weekendmorgener, børnefødselsdage og som en nem dessert efter aftensmaden. Og så kan de toppes med alt hvad hjertet begærer. En af mine favoritter er citronsaft og sukker.
 
-Opskriften her er en helt klassisk pandekageopskrift. De kan laves i forvejen, og blot lunes let i ovnen.
+Opskriften her er en helt klassisk pandekageopskrift. Vil du variere, så prøv mine [bananpandekager](/opskrifter/bananpandekager/), [kakaopandekager](/opskrifter/kakaopandekager/), [citronpandekager med birkes](/opskrifter/citronpandekager-med-birkes/) eller [pandekager med surdejsrester](/opskrifter/surdejspandekager/). De kan laves i forvejen, og blot lunes let i ovnen.
 
 Opskriften giver ca. 18-20 stk.
-
-Vil du variere? Prøv mine [bananpandekager](/opskrifter/bananpandekager/), [kakaopandekager](/opskrifter/kakaopandekager/), [citronpandekager med birkes](/opskrifter/citronpandekager-med-birkes/) eller [pandekager med surdejsrester](/opskrifter/surdejspandekager/).

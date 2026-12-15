@@ -48,6 +48,6 @@ tips:
 related: [cookie-cups-saltkaramel, brioche-banan-saltkaramel, studenterbrod, brownie]
 ---
 
-Jeg havde en rest brownie tilbage, som jeg fik lyst til at trylle om til noget nyt, og resultatet blev de her.
+Jeg havde en rest [brownie](/opskrifter/brownie/) tilbage, som jeg fik lyst til at trylle om til noget nyt, og resultatet blev de her.
 
-De små kugler med en skjult saltkaramelmidte er en kæmpe bombe og helt uimodståelige. Og det kommer fra en sukkergris.
+De små kugler med en skjult saltkaramelmidte er en kæmpe bombe og helt uimodståelige. Er du også saltkaramel-fan, så prøv mine [cookie cups med saltkaramel](/opskrifter/cookie-cups-saltkaramel/). Og det kommer fra en sukkergris.

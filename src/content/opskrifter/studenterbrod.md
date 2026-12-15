@@ -56,7 +56,7 @@ related: [cookie-cups-saltkaramel, browniekugler-saltkaramel, brioche-banan-salt
 
 De her studenterbrød startede ud som et forsøg, for jeg tænkte "tør man virkelig at eksperimentere med en klassiker?", men jeg gjorde det. De blev gode. Virkelig gode. Men de er selvfølgelig på ingen måde som klassikeren. Er du ikke til karamel, så skifter du det selvfølgelig bare ud med hindbærmarmelade.
 
-Studenterbrød er virkelig en lækker kage, hvis du ligger inde med kagerester, eller bare vil købe kager og smække denne sammen. Uanset hvilke kager du bruger, skal den nok blive god. Det gode ved romkuglemassen er nemlig, at du bare smager den til efter egne præferencer.
+Studenterbrød er virkelig en lækker kage, hvis du ligger inde med kagerester, eller bare vil købe kager og smække denne sammen. Uanset hvilke kager du bruger, skal den nok blive god. Det gode ved [romkuglemassen](/opskrifter/romkugler/) er nemlig, at du bare smager den til efter egne præferencer.
 
 Jeg bruger marcipan i min romkugledej, fordi jeg synes det giver en virkelig god smag. Derudover anvender jeg altid kun ægte smør, en god hollandsk kakao og nogle gang romessens eller kaffe.
 

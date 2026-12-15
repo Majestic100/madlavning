@@ -41,10 +41,8 @@ Bløde, lækre sundere dadelkugler med kaffesmag forener intens aroma med naturl
 
 Den fyldige kaffesmag balanceres af et tyndt lag mørk chokolade, der tilfører dybde og en let bitterhed, som klæder de søde dadler perfekt. På toppen drysses et strejf af flagesalt, der fremhæver alle smagsnuancerne og skaber den perfekte kontrast mellem sødt, salt og bittert.
 
-Disse dadelkugler med kaffe, havregryn og mørk chokolade er ideelle som en lille treat til kaffen, et hyggeligt indslag på dessertbordet eller som et mere bevidst alternativ til traditionelle søde sager. Kombinationen af naturlige ingredienser og intens smag gør dem til en favorit hos både kaffeelskere og chokoladefans.
+Disse dadelkugler med kaffe, havregryn og mørk chokolade er ideelle som en lille treat til kaffen, et hyggeligt indslag på dessertbordet eller som et mere bevidst alternativ til traditionelle søde sager. Kombinationen af naturlige ingredienser og intens smag gør dem til en favorit hos både kaffeelskere og chokoladefans. Kan du lide kaffe i dine desserter, så prøv også min [klassiske tiramisu](/opskrifter/tiramisu/), og er du til nødder, så prøv mine [dadelkugler med hasselnød](/opskrifter/dadelkugler-hasselnoed/).
 
 Min mand er helt vild med de her kugler, og jeg har endda serveret dem for folk der påstår ikke kan kunne lide dadler med kæmpe succes. De var VILDE med dem! Jeg tør næsten sige at de kan snyde folk til at tro, at de er syndige.
 
 Opskriften giver ca. 20-22 stk. alt efter hvor store du laver dem.
-
-Er du til kaffe i desserten, så prøv også min [klassiske tiramisu uden fløde](/opskrifter/tiramisu/).

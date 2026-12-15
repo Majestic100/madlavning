@@ -55,6 +55,6 @@ instructions:
 related: [browniekugler-saltkaramel, brioche-banan-saltkaramel, studenterbrod, cookiecups-pistacie]
 ---
 
-Følelsen af saltkaramel, der smelter i munden. Du kan næsten smage det, ikke?
+Følelsen af saltkaramel, der smelter i munden. Du kan næsten smage det, ikke? Får du ikke nok, så prøv også mine [browniekugler med saltkaramel](/opskrifter/browniekugler-saltkaramel/).
 
 De her uimodståelige cookie cups holder ikke mange dage herhjemme. Godt, at min svigerinde fik en god portion med hjem, da vi lavede dem sammen.

@@ -45,6 +45,4 @@ tips:
 related: [hindbaertiramisu, dadelkugler-kaffe, jordbaerdessert-i-glas]
 ---
 
-Tiramisu er min ultimative go-to dessert. Fløjlsblød, cremet og helt uden fløde. Hvad mere kan man ønske sig?
-
-Elsker du kaffesmag? Så prøv også mine [dadelkugler med kaffe](/opskrifter/dadelkugler-kaffe/) – perfekte til eftermiddagskaffen.
+Tiramisu er min ultimative go-to dessert. Fløjlsblød, cremet og helt uden fløde. Hvad mere kan man ønske sig? Elsker du kaffesmag, så prøv også mine [dadelkugler med kaffe](/opskrifter/dadelkugler-kaffe/) – perfekte til eftermiddagskaffen. Og vil du have en frisk sommerudgave, så prøv min [tiramisu med hindbær](/opskrifter/hindbaertiramisu/).

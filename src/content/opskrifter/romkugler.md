@@ -39,6 +39,6 @@ related: [pebernoedder, braendte-mandler, surdejsaebleskiver, studenterbrod]
 
 De her romkugler blev noget bedre end jeg havde forestillet mig.
 
-Det hele startede faktisk med, at jeg kom til at bage en brownie lidt for længe, og den derfor skulle bruges til noget andet end det jeg først havde tænkt. Og hvad er mere oplagt end romkugler?
+Det hele startede faktisk med, at jeg kom til at bage en [brownie](/opskrifter/brownie/) lidt for længe, og den derfor skulle bruges til noget andet end det jeg først havde tænkt. Og hvad er mere oplagt end romkugler?
 
 Jeg håber, at du vil prøve dem her :)

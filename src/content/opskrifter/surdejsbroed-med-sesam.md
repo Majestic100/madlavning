@@ -47,8 +47,6 @@ tips:
 related: [surdejspandekager, surdejsaebleskiver, kanelsnegl-surdejsbroed, surdej-chokolade]
 ---
 
-Bag et nemt surdejsbrød med mig. Det her er et virkelig godt begynderbrød, og det sidder næsten med garanti lige i skabet fra første forsøg.
+Bag et nemt surdejsbrød med mig. Det her er et virkelig godt begynderbrød, og det sidder næsten med garanti lige i skabet fra første forsøg. Og har du surdej i overskud bagefter, kan den blive til [surdejspandekager](/opskrifter/surdejspandekager/) eller [surdejsæbleskiver](/opskrifter/surdejsaebleskiver/).
 
 Jeg tilsætter ristet sesam i dejen, fordi det giver en virkelig god smag, men du kan sagtens undlade det.
-
-Har du surdej i overskud? Så brug resterne i mine [surdejspandekager](/opskrifter/surdejspandekager/) eller [surdejsæbleskiver](/opskrifter/surdejsaebleskiver/).

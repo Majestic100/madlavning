@@ -69,6 +69,6 @@ instructions:
 related: [cookie-cups-saltkaramel, browniekugler-saltkaramel, studenterbrod, brioche-kanel]
 ---
 
-Her får i altså endnu en opskrift på mine populære briocheboller med fyld. Denne udgave er med den lækreste vaniljecreme, karamelliserede bananer og hjemmelavet saltkaramel.
+Her får i altså endnu en opskrift på mine populære [briocheboller med fyld](/opskrifter/brioche-kanel/). Denne udgave er med den lækreste vaniljecreme, karamelliserede bananer og hjemmelavet saltkaramel.
 
 Du kan sagtens købe en færdig karamel, hvis du gerne vil spare lidt tid i køkkenet. De bliver helt sikkert gode alligevel :)

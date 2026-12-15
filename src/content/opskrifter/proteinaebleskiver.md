@@ -51,4 +51,4 @@ Jeg har bagt dem tre gange nu, og de smager lige godt hver gang. Dejen er ret ty
 
 Jeg bager æbleskiver i godt med smør, da det forhindrer at de sidder fast og samtidig giver en virkelig flot farve og skorpe.
 
-Jeg har tilsat citron, vanilje og kardemomme i denne udgave, men du kan sagtens undlade kardemomme og citronsaft hvis du har lyst. Jeg synes dog, at det giver en virkelig god smag.
+Jeg har tilsat citron, vanilje og kardemomme i denne udgave, men du kan sagtens undlade kardemomme og citronsaft hvis du har lyst. Har du surdej, så prøv også mine [surdejsæbleskiver](/opskrifter/surdejsaebleskiver/). Jeg synes dog, at det giver en virkelig god smag.

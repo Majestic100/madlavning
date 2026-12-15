@@ -44,12 +44,10 @@ instructions:
 related: [surdejsbroed-med-sesam, proteinaebleskiver, pebernoedder, braendte-mandler]
 ---
 
-I denne weekend har jeg virkelig lavet mange æbleskiver, og de her må være min favorit. Selvom de andre også er virkelig gode. I denne opskrift har jeg tilføjet surdej, som giver æbleskiverne en virkelig god smag.
+I denne weekend har jeg virkelig lavet mange æbleskiver, og de her må være min favorit. Selvom de andre, fx mine [proteinæbleskiver](/opskrifter/proteinaebleskiver/), også er virkelig gode. I denne opskrift har jeg tilføjet surdej, som giver æbleskiverne en virkelig god smag.
 
-Æbleskiver er et must i julen, og hvis du er surdejsbager, så er du nødt til at prøve denne udgave med surdejsrester i. Min surdej var ikke en gammel rest, den havde peaket om morgenen, og jeg bagte med den om eftermiddagen. Så kan jeg overhovedet kalde den rest? Pas, men den gav en god smag alligevel.
+Æbleskiver er et must i julen, og hvis du er surdejsbager (eller gerne vil være det med mit [nemme surdejsbrød](/opskrifter/surdejsbroed-med-sesam/)), så er du nødt til at prøve denne udgave med surdejsrester i. Min surdej var ikke en gammel rest, den havde peaket om morgenen, og jeg bagte med den om eftermiddagen. Så kan jeg overhovedet kalde den rest? Pas, men den gav en god smag alligevel.
 
 Jeg bager æbleskiver i godt med smør, da det forhindrer at de sidder fast og samtidig giver en virkelig flot farve og skorpe.
 
 Jeg har tilsat citronskal og vanilje i denne udgave, men du kan sagtens tilføje kardemomme og citronsaft hvis du har lyst.
-
-Mangler du en god surdej at bage med? Så start med mit [nemme surdejsbrød med ristet sesam](/opskrifter/surdejsbroed-med-sesam/).

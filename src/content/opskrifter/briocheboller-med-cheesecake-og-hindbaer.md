@@ -58,8 +58,6 @@ instructions:
 related: [brioche-blabaer, brioche-kanel, brioche-med-jordbaer]
 ---
 
-En luftig opskrift på briocheboller med cheesecake fyld kombinerer blød, smørfyldt dej med en cremet midte af vanilje cheesecake. De søde boller fyldes med silkeblød ostecreme, toppes med frosne hindbær og afsluttes med en sprød, smøragtig crumble. Resultatet er en luksuriøs dessertbolle, der forener det bedste fra brioche, cheesecake og frugttærte i én mundfuld. De smager altså vanvittig godt, hvis jeg selv skal sige det!
+En luftig opskrift på briocheboller med cheesecake fyld kombinerer blød, smørfyldt dej med en cremet midte af vanilje cheesecake. De søde boller fyldes med silkeblød ostecreme, toppes med frosne hindbær og afsluttes med en sprød, smøragtig crumble. Resultatet er en luksuriøs dessertbolle, der forener det bedste fra brioche, cheesecake og frugttærte i én mundfuld. De smager altså vanvittig godt, hvis jeg selv skal sige det! Prøv også versionen med [blåbær](/opskrifter/brioche-blabaer/) eller med [æble og karamel](/opskrifter/brioche-kanel/).
 
 Bollerne kan fryses, og blot lunes let efter optøning, så er de så gode som friskbagte. Du kan evt. drysse dem med lidt flormelis, hvis de skal se rigtig bageragtige ud. :)
-
-Prøv også versionen med [blåbær](/opskrifter/brioche-blabaer/) eller med [æble og karamel](/opskrifter/brioche-kanel/).

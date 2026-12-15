@@ -51,6 +51,6 @@ tips:
 related: [lemoncurd-med-timian, pandekager, bananpandekager, kakaopandekager]
 ---
 
-Her er min opskrift på de lækreste bløde pandekager med citron, birkes og citronsirup. De er luftige, friske og lige lidt ekstra luksusagtige.
+Her er min opskrift på de lækreste bløde pandekager med citron, birkes og citronsirup. De er luftige, friske og lige lidt ekstra luksusagtige. Server dem gerne med min [lemoncurd med timian](/opskrifter/lemoncurd-med-timian/).
 
 Jeg elsker smagen af citron, og de fine blå birkes giver dem det fineste udseende. Og ja, de sætter sig måske lidt i tænderne, men pyt.

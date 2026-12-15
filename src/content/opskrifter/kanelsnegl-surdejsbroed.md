@@ -50,6 +50,4 @@ related: [kanelsnurrer, kanelcookies, surdejsbroed-med-sesam, surdejspandekager]
 
 Surdejsbrød med smagen af kanelsnegl. Det er virkelig lækkert med smør eller perfekt til french toast.
 
-Sprød skorpe, blød krumme og en skøn kanelsmag.
-
-Har du surdej i overskud? Så brug resterne i mine [surdejspandekager](/opskrifter/surdejspandekager/) eller [surdejsæbleskiver](/opskrifter/surdejsaebleskiver/).
+Sprød skorpe, blød krumme og en skøn kanelsmag. Har du surdej i overskud, kan du bruge den i mine [surdejspandekager](/opskrifter/surdejspandekager/) eller [surdejsæbleskiver](/opskrifter/surdejsaebleskiver/).

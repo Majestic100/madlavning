@@ -55,4 +55,4 @@ Hvis du elsker kanelsnegle og cookies, så er den her cookie lige noget for dig.
 
 Det er altså ikke bare kanel der er blandet i dejen, men remonce, som du ville bruge det i kanelsnegle. Remoncen vendes kort ind i dejen, så den ligger sig som swirls i dejen, hvilket gør den super lækker.
 
-Cookien får nogle lækre karamelliserede områder, som bliver ekstra sprøde, ligesom på en kanelsnegl.
+Cookien får nogle lækre karamelliserede områder, som bliver ekstra sprøde, ligesom på en kanelsnegl. Elsker du kanel, så prøv også mine [kanelsnurrer](/opskrifter/kanelsnurrer/) og mit [surdejsbrød med smag af kanelsnegl](/opskrifter/kanelsnegl-surdejsbroed/).
