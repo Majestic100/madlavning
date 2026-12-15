@@ -55,9 +55,11 @@ instructions:
       - text: "Rør alle ingredienserne til crumblen sammen til det har en smuldret konsistens."
       - text: "Når dejen har hævet, formes den til 16 boller. Vej eventuelt hele dejen, så du kan dele den i lige store stykker. Mine vejede ca. 70 g pr. bolle. Fordel 8 boller på hver bageplade (placer dem forskudt), og lad dem hæve yderligere 30 minutter. Lav en fordybning i hver bolle, eventuelt med et decilitermål. Det er vigtigt at du trykker godt ned. Pensl kanterne med æg."
       - text: "Fyld fordybningerne med cheesecakefyld, fordel hindbær ovenpå, og afslut med crumble langs kanterne. Bag ved 190 grader varmluft i 10-12 minutter. Drys evt. kagerne med flormelis før servering."
-related: [brioche-blabaer, brioche-med-jordbaer, brioche-banan-saltkaramel]
+related: [brioche-blabaer, brioche-kanel, brioche-med-jordbaer]
 ---
 
 En luftig opskrift på briocheboller med cheesecake fyld kombinerer blød, smørfyldt dej med en cremet midte af vanilje cheesecake. De søde boller fyldes med silkeblød ostecreme, toppes med frosne hindbær og afsluttes med en sprød, smøragtig crumble. Resultatet er en luksuriøs dessertbolle, der forener det bedste fra brioche, cheesecake og frugttærte i én mundfuld. De smager altså vanvittig godt, hvis jeg selv skal sige det!
 
 Bollerne kan fryses, og blot lunes let efter optøning, så er de så gode som friskbagte. Du kan evt. drysse dem med lidt flormelis, hvis de skal se rigtig bageragtige ud. :)
+
+Prøv også versionen med [blåbær](/opskrifter/brioche-blabaer/) eller med [æble og karamel](/opskrifter/brioche-kanel/).

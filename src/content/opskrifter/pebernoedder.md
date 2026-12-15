@@ -39,5 +39,5 @@ instructions:
       - text: "Del dejen i 6 stykker, og rul hver portion til en lang pølse på 1 cm tykkelse."
       - text: "Hak den ud i små stykker på 1 cm bredde. Tril til kugler og placer på en bageplade med bagepapir. Der skal være lidt afstand imellem kuglerne."
       - text: "Bag ved 180 grader alm. ovn i ca. 10 minutter eller til de er let gyldne. Afkøl helt."
-related: [kanelcookies, havregrynskugler, cookies]
+related: [romkugler, braendte-mandler, surdejsaebleskiver, proteinaebleskiver]
 ---

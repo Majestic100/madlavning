@@ -47,7 +47,7 @@ instructions:
       - text: "Skær nu dejen i tynde lange strimler, på ca 1,3 cm x 60 cm. Jeg fik 15 stk ud af min dej. Skær med et pizzahjul, hvis du har det. Det er nemmest."
       - text: "Nu skal hver strimmel foldes til en snurre. Det gør du ved at sno dejen rundt om dine fingre til du kun har et lille stykke dej tilbage, som du så lægger hen over midten af dejen og gemmer i hullet på bagsiden. (Se evt. videoen på Instagram)"
       - text: "Lad nu snurrene hæve i 1 time, hvorefter de pensles med æg og bages ved 190 grader alm. ovn i 10-12 minutter alt efter størrelse. Du kan evt. pensle dem med smeltet smør eller sukkersirup efter bagning, men det er ikke nødvendigt."
-related: [kanelcookies, chokoladeboller, brioche-med-jordbaer]
+related: [kanelcookies, kanelsnegl-surdejsbroed, gifler, kanelgranola]
 ---
 
 Der er bare noget helt særligt ved duften af nybagte kanelsnurrer. Den varme kanel, det smeltede smør og den bløde gærdej skaber en kombination, som er svær at modstå. Denne opskrift giver luftige og saftige kanelsnurrer med masser af fyld i hver eneste fold.

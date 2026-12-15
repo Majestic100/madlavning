@@ -38,9 +38,11 @@ instructions:
 tips:
   - "Mortér lidt af sukkeret med citronskallen for at fremhæve smagen endnu mere."
   - "Landæg med ekstra orange blommer giver den flotte solgule farve."
-related: [citronmarengs-smaakager, citronpandekager-med-birkes]
+related: [citronmarengs-smaakager, citronpandekager-med-birkes, smores-taerte]
 ---
 
 Jeg elsker at lege med urter i desserter, og timian giver den skønneste aromatiske dybde til klassisk lemoncurd.
 
 Den er silkeblød, frisk og perfekt både som fyld i desserter eller som en luksus-marmelade på et stykke brød. Gerne surdej.
+
+Brug den i mine [småkager med lemoncurd og marengs](/opskrifter/citronmarengs-smaakager/), eller server den til [citronpandekager med birkes](/opskrifter/citronpandekager-med-birkes/).

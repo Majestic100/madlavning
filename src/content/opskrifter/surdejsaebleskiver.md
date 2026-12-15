@@ -41,7 +41,7 @@ instructions:
       - text: "Pisk æggehvider helt stive og vend dem forsigtigt i dejen."
       - text: "Bag æbleskiver ved middelvarme i godt med smør. Vend dem en kvart omgang af gangen og tilføj efterhånden lidt mere dej til de er helt runde og gyldne. Tip! Brug en isske til at dosere dejen og et grillspyd til at rotere dem."
       - text: "Servér med marmelade og sukker efter ønske mens de stadig er lune."
-related: [proteinaebleskiver, surdejspandekager, pandekager]
+related: [surdejsbroed-med-sesam, proteinaebleskiver, pebernoedder, braendte-mandler]
 ---
 
 I denne weekend har jeg virkelig lavet mange æbleskiver, og de her må være min favorit. Selvom de andre også er virkelig gode. I denne opskrift har jeg tilføjet surdej, som giver æbleskiverne en virkelig god smag.
@@ -51,3 +51,5 @@ I denne weekend har jeg virkelig lavet mange æbleskiver, og de her må være mi
 Jeg bager æbleskiver i godt med smør, da det forhindrer at de sidder fast og samtidig giver en virkelig flot farve og skorpe.
 
 Jeg har tilsat citronskal og vanilje i denne udgave, men du kan sagtens tilføje kardemomme og citronsaft hvis du har lyst.
+
+Mangler du en god surdej at bage med? Så start med mit [nemme surdejsbrød med ristet sesam](/opskrifter/surdejsbroed-med-sesam/).

@@ -42,9 +42,11 @@ instructions:
       - text: "Pisk æggeblandingen i de tørre ingredienser lidt ad gangen, til dejen samler sig."
       - text: "Når dejen er rørt godt sammen, kommes surdejen i, og der blandes grundigt, til dejen er homogen."
       - text: "Bag pandekagerne i smør ved middelhøj varme på en pande."
-related: [pandekager, bananpandekager, surdej-chokolade]
+related: [surdejsbroed-med-sesam, pandekager, bananpandekager, surdejsaebleskiver]
 ---
 
 Jeg bikser jævnligt pandekager sammen til mine børn, og denne gang tilføjede jeg surdejsrester og havremel. Havremelet gav pandekagerne en virkelig god smag.
 
 Så her er en opskrift på surdejspandekager, der ikke er spild af ingredienser.
+
+Mangler du en god surdej at bage med? Så start med mit [nemme surdejsbrød med ristet sesam](/opskrifter/surdejsbroed-med-sesam/).

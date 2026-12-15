@@ -47,9 +47,11 @@ instructions:
       - text: "Bag ved 170 grader varmluft nederst i ovnen i 20-25 minutter, indtil de er let gyldne, og marengsen har fået en fin afbagning."
 tips:
   - "Marengsen letter under bagningen, men efter afkøling sidder den fint fast på kagerne igen."
-related: [lemoncurd-med-timian, smores-taerte]
+related: [lemoncurd-med-timian, citronpandekager-med-birkes, smores-taerte]
 ---
 
 Det her er ikke bare en småkage. Sprød mørdej, sød og luftig marengs og en frisk lemoncurd, der giver det perfekte syrlige modspil, plus et lille hint af timian.
 
 Sammensætningen smagte jeg første gang for en del år siden, da min mor havde bagt dem i en aflang udgave. Jeg har lavet dem som små enkelte kager.
+
+[Lav din egen lemoncurd her](/opskrifter/lemoncurd-med-timian/), og giv den et hint af timian.

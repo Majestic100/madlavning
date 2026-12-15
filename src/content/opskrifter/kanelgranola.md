@@ -41,7 +41,7 @@ instructions:
       - text: "Bag det i ca. 30-40 minutter ved 160 grader varmluft til det er gyldent på overfladen. Du skal ikke vende det undervejs."
       - text: "Fordel chokoladen henover den varme granola og lad det smelte, og spred det så udover hele overfladen, og lad det størkne før du knækker granolaen ud."
       - text: "Opbevar det i en tætsluttende beholder."
-related: [kernecookies, dadelkugler-kaffe]
+related: [aeblekanelbarer, kanelcookies, kernecookies, dadelkugler-kaffe]
 ---
 
 Jeg elsker en god granola i chunky stykker, som kan spises med mælk eller på græsk yoghurt. Jeg spiser endda den her som snack, fordi det bare smager så godt. Og i denne udgave har jeg tilføjet kanel, fordi jeg synes det giver det en virkelig god smag, og passer perfekt til efteråret.

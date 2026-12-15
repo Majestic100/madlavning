@@ -34,7 +34,7 @@ instructions:
     steps:
       - text: "Det er meget simpelt. Rør det hele sammen i en røremaskine med en flad spartel, og smag massen til. Alternativt kan du ælte massen i hånden. Det kan være nødvendigt med mere eller mindre marmelade, alt efter hvilke kagerester du bruger."
       - text: "Form og rul dine romkugler i kokos eller krymmel. Jeg opbevarer dem på køl, og tager dem ud i god tid, så de når at blive lidt bløde før servering."
-related: [studenterbrod, dadelkugler-kaffe]
+related: [pebernoedder, braendte-mandler, surdejsaebleskiver, studenterbrod]
 ---
 
 De her romkugler blev noget bedre end jeg havde forestillet mig.

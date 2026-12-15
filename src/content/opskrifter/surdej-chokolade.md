@@ -36,7 +36,7 @@ instructions:
       - text: "Læg i en hævekurv drysset med rismel og stil på køl i minimum 8 timer – gerne længere."
       - text: "Forvarm ovnen til 250°C i ca. 45 minutter (gerne med bagestål eller bageplade). Lav et snit i brødet og bag med damp (f.eks. 1 dl vand i bunden). Sluk ovnen og bag i 20 minutter."
       - text: "Tænd derefter ovnen på 230°C varmluft, luk dampen ud og bag i yderligere 20 minutter – eller til kernetemperaturen er 98°C. Lad brødet køle af i minimum 1 time, før du skærer i det."
-related: [kanelsnurrer, gulerodsboller]
+related: [surdejsbroed-med-sesam, kanelsnegl-surdejsbroed, surdejspandekager, surdejsaebleskiver]
 ---
 
 Der er noget helt særligt ved at bage sit eget surdejsbrød – og når man tilføjer store stykker mørk chokolade, bliver det svært at stoppe ved én skive. Her deler jeg min opskrift på surdejsbrød med mørk chokolade, som smager helt fantastisk. Det er et brød med sprød skorpe, luftig krumme og lige den rette balance mellem surdejens syrlighed og chokoladens dybe sødme.
@@ -48,3 +48,5 @@ Jeg bruger Callebaut 811 chokolade i mit brød, men det smager helt sikkert ogs�
 Jeg har granitskærver i bunden af min ovn, som får 1 dl vand under bagning, men andet form for damp kan sikkert også fungere fint.
 
 God fornøjelse :)
+
+Har du surdej i overskud? Så brug resterne i mine [surdejspandekager](/opskrifter/surdejspandekager/) eller [surdejsæbleskiver](/opskrifter/surdejsaebleskiver/).

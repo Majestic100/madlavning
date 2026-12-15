@@ -42,7 +42,7 @@ instructions:
       - text: "Vend til sidst det afkølede smør i, og steg pandekagerne ved god varme på panden."
 tips:
   - "Fyld dem med vaniljeis eller banan, flødeskum og chokoladesauce."
-related: [pandekager, bananpandekager, citronpandekager-med-birkes]
+related: [pandekager, bananpandekager, surdejspandekager, citronpandekager-med-birkes]
 ---
 
 Pandekager er bare altid et hit. Jeg kender i hvert fald ikke nogen, som ikke kan lide pandekager.

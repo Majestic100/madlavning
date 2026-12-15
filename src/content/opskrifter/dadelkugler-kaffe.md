@@ -34,7 +34,7 @@ instructions:
     steps:
       - text: "Blend alle ingredienser i en minihakker eller foodprocessor og tril til kugler."
       - text: "Dyp dem i smeltet chokolade (gerne tempereret) og drys med flagesalt."
-related: [kernecookies, kanelgranola, romkugler]
+related: [tiramisu, dadelkugler-hasselnoed, dadel-snickers, havre-peanut-snickers]
 ---
 
 Bløde, lækre sundere dadelkugler med kaffesmag forener intens aroma med naturlig sødme. De saftige dadler blendes med finvalsede havregryn, som giver en let, cremet struktur og en mættende konsistens, der gør hver kugle til en lille, luksuriøs snack.
@@ -46,3 +46,5 @@ Disse dadelkugler med kaffe, havregryn og mørk chokolade er ideelle som en lill
 Min mand er helt vild med de her kugler, og jeg har endda serveret dem for folk der påstår ikke kan kunne lide dadler med kæmpe succes. De var VILDE med dem! Jeg tør næsten sige at de kan snyde folk til at tro, at de er syndige.
 
 Opskriften giver ca. 20-22 stk. alt efter hvor store du laver dem.
+
+Er du til kaffe i desserten, så prøv også min [klassiske tiramisu uden fløde](/opskrifter/tiramisu/).

@@ -48,7 +48,7 @@ instructions:
       - text: "Kog citronsaft og sukker til sirup i ca. 5 minutter. Pas på, at den ikke koger for længe."
 tips:
   - "Servér med sirup og flormelis, eller endnu bedre en kugle vaniljeis."
-related: [lemoncurd-med-timian, pandekager, bananpandekager]
+related: [lemoncurd-med-timian, pandekager, bananpandekager, kakaopandekager]
 ---
 
 Her er min opskrift på de lækreste bløde pandekager med citron, birkes og citronsirup. De er luftige, friske og lige lidt ekstra luksusagtige.

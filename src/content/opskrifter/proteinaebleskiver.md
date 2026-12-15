@@ -42,7 +42,7 @@ instructions:
       - text: "Pisk æggehvider helt stive og vend dem forsigtigt i dejen med en dejskraber."
       - text: "Bag æbleskiver ved middelvarme i godt med smør. Vend dem en kvart omgang af gangen og tilføj efterhånden lidt mere dej til de er helt runde og gyldne. Tip! Brug en isske til at dosere dejen og et grillspyd til at rotere dem."
       - text: "Servér med marmelade og sukker efter ønske mens de stadig er lune."
-related: [surdejsaebleskiver, pandekager, kakaopandekager]
+related: [surdejsaebleskiver, dadelkugler-kaffe, havre-peanut-snickers, pebernoedder]
 ---
 
 Jeg fik en idé en aften, da jeg var gået i seng. Kan man mon komme hytteost i æbleskiver, ligesom at man kan komme dem i pandekager? Så det lod jeg selvfølgelig komme an på en prøve. Og det kunne man!

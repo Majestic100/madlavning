@@ -45,9 +45,11 @@ instructions:
       - text: "Lad brødet køle af i mindst 1 time, før du skærer i det, selvom det er fristende."
 tips:
   - "Opskriften er et 70 % hydreret surdejsbrød, som er perfekt, hvis du er ny i surdej. Den kan sagtens laves med højere hydrering."
-related: [surdejsbroed-med-sesam, kanelsnurrer, surdej-chokolade]
+related: [kanelsnurrer, kanelcookies, surdejsbroed-med-sesam, surdejspandekager]
 ---
 
 Surdejsbrød med smagen af kanelsnegl. Det er virkelig lækkert med smør eller perfekt til french toast.
 
 Sprød skorpe, blød krumme og en skøn kanelsmag.
+
+Har du surdej i overskud? Så brug resterne i mine [surdejspandekager](/opskrifter/surdejspandekager/) eller [surdejsæbleskiver](/opskrifter/surdejsaebleskiver/).

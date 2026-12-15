@@ -43,7 +43,7 @@ instructions:
       - text: "Pisk æg og mælk sammen, og bland de tørre ingredienser i en anden skål."
       - text: "Pisk æggeblandingen i melblandingen lidt ad gangen, til du har en homogen masse. Tilføj bananerne og vaniljeessensen til sidst."
       - text: "Steg pandekagerne i en masse smør, og nyd dem med ahornsirup."
-related: [pandekager, kakaopandekager, citronpandekager-med-birkes]
+related: [pandekager, kakaopandekager, surdejspandekager, citronpandekager-med-birkes]
 ---
 
 Jeg skulle ikke nyde noget af bananpandekager, fordi jeg syntes, det var børnemad. Men jeg blev klogere, og nu synes jeg, de smager godt. Specielt med en masse ahornsirup på.
