@@ -34,10 +34,10 @@ instructions:
       - text: "Lad det simre, indtil vandet er fordampet, og sukkeret krystalliserer og samler sig om mandlerne. Rør i det ofte."
       - text: "Nu sænker du blusset til lav varme og rører konstant, indtil sukkeret begynder at karamellisere let omkring mandlerne. Det må endelig ikke smelte helt, da mandlerne så bliver alt for hårde at spise."
       - text: "Hæld mandlerne ud på bagepapir, og afkøl dem helt."
-related: [pebernoedder, havregrynskugler, romkugler]
+related: [pebernoedder, romkugler, surdejsaebleskiver, proteinaebleskiver]
 ---
 
-Brændte mandler hører julen til. Duften, når sukkeret begynder at karamellisere på panden, er ren julestemning, og de er nemmere at lave selv, end man skulle tro.
+Brændte mandler hører julen til. Duften, når sukkeret begynder at karamellisere på panden, er ren julestemning, og de er nemmere at lave selv, end man skulle tro. De passer perfekt på julebordet sammen med [pebernødder](/opskrifter/pebernoedder/) og [romkugler](/opskrifter/romkugler/).
 
 Opskriften kræver kun fem ingredienser og en pande, og så er de klar på cirka 20 minutter. Vil du give dem en anden smag, kan du fx tilsætte kanel eller lakrids.
 

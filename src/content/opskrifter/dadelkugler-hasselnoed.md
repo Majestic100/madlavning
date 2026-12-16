@@ -38,9 +38,9 @@ instructions:
       - text: "Blend græskarkernerne, til de har en fin størrelse til at rulle kuglerne i. Sæt til side."
       - text: "Blend dadlerne med kogende vand, kakao, hasselnødder og salt, til du er tilfreds med konsistensen."
       - text: "Bland hørfrø og sesam i massen, og rul den til kugler. Tril dem til sidst i græskarkernerne."
-related: [dadelkugler-kaffe, dadel-snickers, kernecookies]
+related: [dadelkugler-kaffe, dadel-snickers, havre-peanut-snickers, kernecookies]
 ---
 
 De smager og dufter lidt som nutella på grund af de ristede hasselnødder, og så er de bare så flotte med den grønne farve.
 
-Det her var tredje afsnit af Sundere Søndag. Kuglerne er lækre i madpakken eller som en eftermiddagssnack.
+Det her var tredje afsnit af Sundere Søndag. Elsker du kaffesmag, så prøv også mine [dadelkugler med kaffe](/opskrifter/dadelkugler-kaffe/). Kuglerne er lækre i madpakken eller som en eftermiddagssnack.

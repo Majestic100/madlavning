@@ -37,13 +37,13 @@ instructions:
       - text: "Bland æg og mælk sammen i en skål, og de tørre ingredienser sammen i en anden skål."
       - text: "Hæld ægge/mælkeblandingen ned til de tørre ingredienser lidt af gangen, og pisk klumperne ud mens dejen er tyk."
       - text: "Pisk til sidst det smeltede smør i dejen. Lad den evt. hvile lidt, før du bager dine pandekager ved høj varme."
-related: [aeblekage, kernecookies]
+related: [bananpandekager, surdejspandekager, kakaopandekager, citronpandekager-med-birkes]
 ---
 
 Jeg ELSKER pandekager. Det er noget jeg har lavet utrolig meget af, lige siden jeg kunne finde ud af at gå i køkkenet. De kan bruges til så mange ting, og så er de altså bare virkelig nemme og hurtige at lave.
 
 De egner sig både til hyggelige weekendmorgener, børnefødselsdage og som en nem dessert efter aftensmaden. Og så kan de toppes med alt hvad hjertet begærer. En af mine favoritter er citronsaft og sukker.
 
-Opskriften her er en helt klassisk pandekageopskrift. De kan laves i forvejen, og blot lunes let i ovnen.
+Opskriften her er en helt klassisk pandekageopskrift. Vil du variere, så prøv mine [bananpandekager](/opskrifter/bananpandekager/), [kakaopandekager](/opskrifter/kakaopandekager/), [citronpandekager med birkes](/opskrifter/citronpandekager-med-birkes/) eller [pandekager med surdejsrester](/opskrifter/surdejspandekager/). De kan laves i forvejen, og blot lunes let i ovnen.
 
 Opskriften giver ca. 18-20 stk.

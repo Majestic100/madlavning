@@ -41,7 +41,7 @@ instructions:
       - text: "Bland alle ingredienser til bunden sammen, og pres ned i en mini cupcakeform eller fødevaregodkendt isterningebakke. Det er vigtigt at presse dem virkelig godt sammen."
       - text: "Smelt chokolade og peanutbutter og fordel over bundene mens de stadig er i formen. Top med peanuts."
       - text: "Sæt dem på køl til de har sat sig. Velbekomme!"
-related: [dadel-snickers, dadelkugler-kaffe, kernecookies]
+related: [dadel-snickers, dadelkugler-kaffe, dadelkugler-hasselnoed, proteinaebleskiver]
 ---
 
 Den her nemme sundere snack er et virkelig godt alternativ, til når du har lyst til en syndig snack. Den består af få ingredienser, der er nemme at få fingrene i. Måske du endda allerede har dem i dine køkkenskabe.

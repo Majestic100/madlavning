@@ -66,9 +66,9 @@ instructions:
       - text: "Lav en fordybning i hver bolle, eventuelt med et decilitermål. Det er vigtigt, at du trykker godt ned. Tryk evt efter med fingrene. Pensl kanterne med æg."
       - text: "Fyld fordybningerne med vaniljecreme, bananskiver og afslut med crumble langs kanterne. Bag ved 190 grader varmluft i 10-12 minutter."
       - text: "Afkøl dem og top med saltkaramel. Husk, at saltkaramellen smelter ned over kagerne, hvis de stadig er lune. Det gør dog ikke noget :)"
-related: [brioche-med-jordbaer, brioche-blabaer, briocheboller-med-cheesecake-og-hindbaer]
+related: [cookie-cups-saltkaramel, browniekugler-saltkaramel, studenterbrod, brioche-kanel]
 ---
 
-Her får i altså endnu en opskrift på mine populære briocheboller med fyld. Denne udgave er med den lækreste vaniljecreme, karamelliserede bananer og hjemmelavet saltkaramel.
+Her får i altså endnu en opskrift på mine populære [briocheboller med fyld](/opskrifter/brioche-kanel/). Denne udgave er med den lækreste vaniljecreme, karamelliserede bananer og hjemmelavet saltkaramel.
 
 Du kan sagtens købe en færdig karamel, hvis du gerne vil spare lidt tid i køkkenet. De bliver helt sikkert gode alligevel :)

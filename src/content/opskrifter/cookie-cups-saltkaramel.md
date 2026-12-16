@@ -52,9 +52,9 @@ instructions:
       - text: "Smelt sukkeret i en kasserolle, til det når ca. 175-180 grader. Varm imens fløden op til lige under kogepunktet."
       - text: "Tilsæt den lune fløde under omrøring, og derefter smør i tern. Kog det hele op, til det når 110 grader. Det skal gerne koge videre og nå omkring 112-114 grader, men ikke varmere, da karamellen så bliver for fast. Afkøl i et kvarters tid, før du kommer den i en sprøjtepose."
       - text: "Fyld dine cookies med saltkaramel, top dem med et lag chokolade, og drys til sidst lidt flagesalt på."
-related: [cookiecups-pistacie, tykke-cookies, browniekugler-saltkaramel]
+related: [browniekugler-saltkaramel, brioche-banan-saltkaramel, studenterbrod, cookiecups-pistacie]
 ---
 
-Følelsen af saltkaramel, der smelter i munden. Du kan næsten smage det, ikke?
+Følelsen af saltkaramel, der smelter i munden. Du kan næsten smage det, ikke? Får du ikke nok, så prøv også mine [browniekugler med saltkaramel](/opskrifter/browniekugler-saltkaramel/).
 
 De her uimodståelige cookie cups holder ikke mange dage herhjemme. Godt, at min svigerinde fik en god portion med hjem, da vi lavede dem sammen.

@@ -54,10 +54,10 @@ instructions:
 tips:
   - "Skær giflerne brede nok, ellers vælter de. Jeg taler af erfaring. ;)"
   - "Rul dejen tyndt ud, omkring 0,5 cm, så giflerne får det helt rigtige udtryk."
-related: [kanelsnurrer, chokoladeboller, snurrer-med-smoer]
+related: [kanelsnurrer, kanelcookies, kanelsnegl-surdejsbroed, snurrer-med-smoer]
 ---
 
-Jeg elsker gifler. Og jeg har spist mange igennem tiden. Og derfor var det også en selvfølge, at jeg en dag måtte lave min egen opskrift på dem, og efter flere hundrede gifler, knækkede jeg endelig koden til dem. Og NØJ de smager godt!
+Jeg elsker gifler. Og jeg har spist mange igennem tiden. Og derfor var det også en selvfølge, at jeg en dag måtte lave min egen opskrift på dem, og efter flere hundrede gifler, knækkede jeg endelig koden til dem. Og NØJ de smager godt! Er du til kanel, så prøv også mine [kanelsnurrer](/opskrifter/kanelsnurrer/).
 
 Det er vigtigt, at giflerne skæres brede nok, da de ellers vælter og her taler jeg af erfaring. ;) Dejen skal også rulles tyndt nok ud, så man får det helt rigtige udtryk.
 

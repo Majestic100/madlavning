@@ -64,10 +64,10 @@ instructions:
       - text: "Lav en fordybning i hver bolle, eventuelt med et decilitermål. Det er vigtigt at du trykker godt ned. Pensl kanterne med æg."
       - text: "Fyld fordybningerne med cheesecakefyld og fordel æblerne ovenpå. Bag ved 190 grader varmluft i 10-12 minutter."
       - text: "Når kagerne er afkølet, sprøjtes de med karamel. Velbekomme!"
-related: [briocheboller-med-cheesecake-og-hindbaer, brioche-blabaer, brioche-banan-saltkaramel]
+related: [brioche-blabaer, briocheboller-med-cheesecake-og-hindbaer, brioche-banan-saltkaramel]
 ---
 
-De lækreste boller med cheesecake, æbler og karamel. De her bløde boller er en kæmpe favorit herhjemme, og vi har efterhånden lavet dem med mange slags fyld. Denne udgave er SÅ lækker med karamelliserede æbler, den dejlige smag af kanel og den lækreste karamel.
+De lækreste boller med cheesecake, æbler og karamel. De her bløde boller er en kæmpe favorit herhjemme, og vi har efterhånden lavet dem med mange slags fyld, bl.a. [blåbær](/opskrifter/brioche-blabaer/) og [hindbær](/opskrifter/briocheboller-med-cheesecake-og-hindbaer/). Denne udgave er SÅ lækker med karamelliserede æbler, den dejlige smag af kanel og den lækreste karamel.
 
 Lad dig ikke skræmme af de mange processer. Hvis du følger min opskrift punkt for punkt, så er den rimelig overskuelig at gå til. Jeg forbereder nemlig alt fyldet mens dejen hæver.
 

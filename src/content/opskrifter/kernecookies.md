@@ -37,7 +37,7 @@ instructions:
       - text: "Tilsæt alle kerner og salt, og vend massen sammen."
       - text: "Brug en udstikker i Ø6 cm til at forme dem. Læg udstikkeren på bagepapir og kom en stor tsk i, og pres det godt ned og fjern forsigtigt udstikkeren. De skal være ca 1 cm høje."
       - text: "Bag dem ved 180 grader varmluft til de er godt gyldne langs kanten. Det tog ca 12 minutter med min ovn, men hold øje. Top dem med smeltet mørk chokolade, hvis du har lyst."
-related: [dadelkugler-kaffe, kanelgranola]
+related: [dadelkugler-kaffe, dadelkugler-hasselnoed, havre-peanut-snickers, kanelgranola]
 ---
 
 Disse sunde kernecookies er et nærende alternativ til traditionelle småkager og er perfekte som mellemmåltid eller snack på farten. Cookiesene er naturligt sødet med moden banan, hvilket giver en blød sødme uden behov for raffineret sukker. Kombinationen af banan og sprøde kerner skaber en fyldig smag og en tilfredsstillende konsistens.

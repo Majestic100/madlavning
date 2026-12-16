@@ -46,6 +46,6 @@ tips:
 related: [pizzadej, bigmac]
 ---
 
-Hvis du elsker hvidløgsbrød, så er du nødt til at prøve en hvidløgspizza. Den sprøde bund med confiteret hvidløg, parmesan og mozzarella er den perfekte kombination.
+Hvis du elsker hvidløgsbrød, så er du nødt til at prøve en hvidløgspizza. Den sprøde bund af min [48-timers pizzadej](/opskrifter/pizzadej/) med confiteret hvidløg, parmesan og mozzarella er den perfekte kombination.
 
 Du kan også toppe med frisk timian eller rosmarin for at få en mere aromatisk smag. Og gør smagen endnu mere skarp med hvidløgsolie på toppen.

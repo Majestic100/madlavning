@@ -47,7 +47,7 @@ instructions:
       - text: "Skær nu dejen i tynde lange strimler, på ca 1,3 cm x 60 cm. Jeg fik 15 stk ud af min dej. Skær med et pizzahjul, hvis du har det. Det er nemmest."
       - text: "Nu skal hver strimmel foldes til en snurre. Det gør du ved at sno dejen rundt om dine fingre til du kun har et lille stykke dej tilbage, som du så lægger hen over midten af dejen og gemmer i hullet på bagsiden. (Se evt. videoen på Instagram)"
       - text: "Lad nu snurrene hæve i 1 time, hvorefter de pensles med æg og bages ved 190 grader alm. ovn i 10-12 minutter alt efter størrelse. Du kan evt. pensle dem med smeltet smør eller sukkersirup efter bagning, men det er ikke nødvendigt."
-related: [kanelcookies, chokoladeboller, brioche-med-jordbaer]
+related: [kanelcookies, kanelsnegl-surdejsbroed, gifler, kanelgranola]
 ---
 
 Der er bare noget helt særligt ved duften af nybagte kanelsnurrer. Den varme kanel, det smeltede smør og den bløde gærdej skaber en kombination, som er svær at modstå. Denne opskrift giver luftige og saftige kanelsnurrer med masser af fyld i hver eneste fold.
@@ -56,7 +56,7 @@ Dejen er nem at arbejde med og bliver dejlig blød efter bagning. Det generøse 
 
 Kanelsnurrerne smager fantastisk, som de er, men en simpel glasur løfter dem lige det sidste og giver den velkendte søde afslutning. Foretrækker du dem uden glasur, er de mindst lige så lækre.
 
-De er perfekte til eftermiddagskaffen, weekendhyggen eller når du vil forkæle familie og venner med hjemmebag. Og hvis du bager en stor portion, kan de sagtens fryses ned, så du altid har en lækker kanelsnurre klar.
+De er perfekte til eftermiddagskaffen, weekendhyggen eller når du vil forkæle familie og venner med hjemmebag. Kan du ikke få nok af kanel, så prøv også mine [kanelsneglecookies](/opskrifter/kanelcookies/) og [gifler](/opskrifter/gifler/). Og hvis du bager en stor portion, kan de sagtens fryses ned, så du altid har en lækker kanelsnurre klar.
 
 Mit bedste råd er at lade dem hæve ordentligt og tage dem ud af ovnen, så snart de har fået en flot gylden farve. På den måde forbliver de bløde og saftige i stedet for at blive tørre.
 
