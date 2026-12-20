@@ -57,11 +57,11 @@ instructions:
       - text: "Top med iceberg, rå løg og big mac sauce."
 tips:
   - "Fyldet i opskriften er nok til to pizzaer. Dejen giver seks kugler, så resten kan bruges til andre pizzaer eller fryses."
-related: [pizzadej]
+related: [pizzadej, hvidlogspizza, mozzarellasticks-filodej]
 ---
 
 Forestil dig en Big Mac burger, men forvandlet til en pizza. Det her er en af vores helt store favoritter, og det er også altid et kæmpe hit når vi serverer den for gæster.
 
-Den er et perfekt alternativ til en klassisk salatpizza med kebab. Kombinationen af oksekød, iceberg salat, rå løg og den lækre hjemmelavede dressing gør sig bare virkelig godt til en god pizzabund.
+Den er et perfekt alternativ til en klassisk salatpizza med kebab. Kombinationen af oksekød, iceberg salat, rå løg og den lækre hjemmelavede dressing gør sig bare virkelig godt til en god pizzabund som min [48-timers pizzadej](/opskrifter/pizzadej/).
 
 Du kan også købe dressingen hos Mc D, hvis du hellere vil det. Jeg er sikker på, at det også smager lækkert.

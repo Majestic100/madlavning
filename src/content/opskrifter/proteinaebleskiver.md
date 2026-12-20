@@ -42,7 +42,7 @@ instructions:
       - text: "Pisk æggehvider helt stive og vend dem forsigtigt i dejen med en dejskraber."
       - text: "Bag æbleskiver ved middelvarme i godt med smør. Vend dem en kvart omgang af gangen og tilføj efterhånden lidt mere dej til de er helt runde og gyldne. Tip! Brug en isske til at dosere dejen og et grillspyd til at rotere dem."
       - text: "Servér med marmelade og sukker efter ønske mens de stadig er lune."
-related: [surdejsaebleskiver, pandekager, kakaopandekager]
+related: [surdejsaebleskiver, dadelkugler-kaffe, havre-peanut-snickers, pebernoedder]
 ---
 
 Jeg fik en idé en aften, da jeg var gået i seng. Kan man mon komme hytteost i æbleskiver, ligesom at man kan komme dem i pandekager? Så det lod jeg selvfølgelig komme an på en prøve. Og det kunne man!
@@ -51,4 +51,4 @@ Jeg har bagt dem tre gange nu, og de smager lige godt hver gang. Dejen er ret ty
 
 Jeg bager æbleskiver i godt med smør, da det forhindrer at de sidder fast og samtidig giver en virkelig flot farve og skorpe.
 
-Jeg har tilsat citron, vanilje og kardemomme i denne udgave, men du kan sagtens undlade kardemomme og citronsaft hvis du har lyst. Jeg synes dog, at det giver en virkelig god smag.
+Jeg har tilsat citron, vanilje og kardemomme i denne udgave, men du kan sagtens undlade kardemomme og citronsaft hvis du har lyst. Har du surdej, så prøv også mine [surdejsæbleskiver](/opskrifter/surdejsaebleskiver/). Jeg synes dog, at det giver en virkelig god smag.

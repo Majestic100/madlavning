@@ -48,11 +48,11 @@ instructions:
       - text: "Varm ovnen op til 180 grader over/undervarme."
       - text: "Placer din dej i bageringe på 7 centimeter og bag i ca. 14 minutter."
       - text: "Afkøl dem før du tager dem ud af formen. Top dem evt. med glasur for ægte kanelsneglesmag."
-related: [cookies, kanelsnurrer, cookiecups-pistacie]
+related: [kanelsnurrer, kanelsnegl-surdejsbroed, gifler, aeblekanelbarer]
 ---
 
 Hvis du elsker kanelsnegle og cookies, så er den her cookie lige noget for dig. Jeg har nemlig blandet kanelsnegleremonce ind i dejen, så den får swirls af remonce i cookies, hvilket giver en virkelig lækker smag.
 
 Det er altså ikke bare kanel der er blandet i dejen, men remonce, som du ville bruge det i kanelsnegle. Remoncen vendes kort ind i dejen, så den ligger sig som swirls i dejen, hvilket gør den super lækker.
 
-Cookien får nogle lækre karamelliserede områder, som bliver ekstra sprøde, ligesom på en kanelsnegl.
+Cookien får nogle lækre karamelliserede områder, som bliver ekstra sprøde, ligesom på en kanelsnegl. Elsker du kanel, så prøv også mine [kanelsnurrer](/opskrifter/kanelsnurrer/) og mit [surdejsbrød med smag af kanelsnegl](/opskrifter/kanelsnegl-surdejsbroed/).

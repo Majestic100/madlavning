@@ -49,9 +49,9 @@ instructions:
       - text: "Pisk fløden til let skum, og vend det hele sammen."
       - text: "Dyp ladyfingers i hindbærcoulis, og saml din tiramisu. Hæld det sidste coulis ud over toppen."
       - text: "Sæt kagen på køl, så længe du har tålmodighed til."
-related: [tiramisu, jordbaerdessert-i-glas]
+related: [tiramisu, dadelkugler-kaffe, jordbaerdessert-i-glas]
 ---
 
-Min mand gav den her dessert et stort thumbs up. Det er den lækreste friske udgave af tiramisu, og hele familien har godkendt den.
+Min mand gav den her dessert et stort thumbs up. Det er den lækreste friske udgave af [tiramisu](/opskrifter/tiramisu/), og hele familien har godkendt den.
 
 Jeg lavede den første gang til min svigermors fødselsdag, og den blev godkendt med det samme.

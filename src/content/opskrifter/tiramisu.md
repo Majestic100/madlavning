@@ -42,7 +42,7 @@ instructions:
       - text: "Drys med kakao før servering."
 tips:
   - "Æggemassen kan piskes over vandbad for en mere fast og luftig konsistens, men du kan også gøre det på klassisk vis."
-related: [hindbaertiramisu, jordbaerdessert-i-glas]
+related: [hindbaertiramisu, dadelkugler-kaffe, jordbaerdessert-i-glas]
 ---
 
-Tiramisu er min ultimative go-to dessert. Fløjlsblød, cremet og helt uden fløde. Hvad mere kan man ønske sig?
+Tiramisu er min ultimative go-to dessert. Fløjlsblød, cremet og helt uden fløde. Hvad mere kan man ønske sig? Elsker du kaffesmag, så prøv også mine [dadelkugler med kaffe](/opskrifter/dadelkugler-kaffe/) – perfekte til eftermiddagskaffen. Og vil du have en frisk sommerudgave, så prøv min [tiramisu med hindbær](/opskrifter/hindbaertiramisu/).

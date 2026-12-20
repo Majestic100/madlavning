@@ -44,9 +44,9 @@ instructions:
       - text: "Blend dadler, kogende vand og peanutbutter til en ensartet masse. Fordel den oven på bunden, og pres hele eller let hakkede peanuts let ned i massen."
       - text: "Smelt chokolade og peanutbutter sammen, og hæld det over."
       - text: "Sæt på køl, til chokoladen har sat sig, og skær i stykker."
-related: [havre-peanut-snickers, dadelkugler-kaffe, dadelkugler-hasselnoed]
+related: [havre-peanut-snickers, dadelkugler-kaffe, dadelkugler-hasselnoed, kernecookies]
 ---
 
 Jeg troede virkelig ikke, at det kunne smage så godt, for det er jo ikke sukker. Men den her snack har reddet mig fra at hoppe i sukkerfælden gang på gang.
 
-Den hemmelige ingrediens er dadler. Min mand er ikke ligefrem begejstret for dadler, men den her snack er han lige så tosset med som jeg. Og det samme gælder de små herhjemme.
+Den hemmelige ingrediens er dadler, ligesom i mine [dadelkugler med kaffe](/opskrifter/dadelkugler-kaffe/). Min mand er ikke ligefrem begejstret for dadler, men den her snack er han lige så tosset med som jeg. Og det samme gælder de små herhjemme.

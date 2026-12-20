@@ -47,9 +47,9 @@ instructions:
       - text: "Bag ved 170 grader over/undervarme i 25-28 minutter, og lad tærten køle helt af."
       - text: "Pisk æggehviderne stive. Kog sukker og vand til 116 grader, og hæld det i æggehviderne i en tynd stråle under piskning. Pisk, til du har en fast og blank marengs."
       - text: "Fordel marengsen på tærten, og giv den en let tur med en brænder."
-related: [citronmarengs-smaakager, brownie]
+related: [citronmarengs-smaakager, lemoncurd-med-timian, brownie]
 ---
 
 Elsker du klassiske s'mores? Så vent lige, til du prøver den her version. Den er perfekt til gæster og meget nemmere at servere.
 
-Herhjemme blev den i den grad godkendt af vores gæster. Sprød bund, intens chokolade og luftig marengs er den bedste kombination.
+Herhjemme blev den i den grad godkendt af vores gæster. Sprød bund, intens chokolade og luftig marengs er den bedste kombination. Er du til marengs, så prøv også mine [småkager med lemoncurd og marengs](/opskrifter/citronmarengs-smaakager/).

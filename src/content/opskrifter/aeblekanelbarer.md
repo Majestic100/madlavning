@@ -54,7 +54,7 @@ instructions:
       - text: "Afkøl kagen let og server med is, eller afkøl den helt og skær den i barer, som kan nydes kolde."
 tips:
   - "Kagen giver 9 store eller 12 små barer."
-related: [aeblekage, studenterbrod, smores-taerte]
+related: [kanelgranola, kanelsnurrer, aeblekage, gifler]
 ---
 
 Jeg elsker kager med crumble, og denne kage er inspireret af en kage jeg har fået ved emmerys, nemlig deres kage med skovbær og crumble. Bunden her er dog mere kikseagtig end den ved emmerys.

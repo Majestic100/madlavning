@@ -51,12 +51,12 @@ instructions:
       - text: "Tilsæt den lune fløde, og rør den ind i sukkeret. Tilsæt derefter smør i tern. Kog det hele op til det når 110 grader - det skal gerne koge videre og nå omkring 112 grader, men det koger videre når du tager den af blusset og burde der, nå de 112 grader. Det må ikke blive varmere end det, da det bliver for fast i konsistensen. Afkøl."
       - text: "Rul nu mørdejen ud. Jeg lavede min i en form på 22x22 cm med løs bund. Den var foret med bagepapir. Rul og skær din dej, så den passer til din form. Bag ved 180 grader over/undervarme til kanterne er gyldne, ca. 10-12 minutter. Afkøl."
       - text: "Rul nu din romkuglemasse ud, så den også passer til formen. Placer mørdejen i bunden af formen, top med den afkølede karamel, og vend til sidst forsigtigt romkuglemassen på. Top med 85 g smeltet chokolade eller glasur. Sæt evt. på køl, hvis du har tålmodighed."
-related: [romkugler, cookies]
+related: [cookie-cups-saltkaramel, browniekugler-saltkaramel, brioche-banan-saltkaramel, romkugler]
 ---
 
 De her studenterbrød startede ud som et forsøg, for jeg tænkte "tør man virkelig at eksperimentere med en klassiker?", men jeg gjorde det. De blev gode. Virkelig gode. Men de er selvfølgelig på ingen måde som klassikeren. Er du ikke til karamel, så skifter du det selvfølgelig bare ud med hindbærmarmelade.
 
-Studenterbrød er virkelig en lækker kage, hvis du ligger inde med kagerester, eller bare vil købe kager og smække denne sammen. Uanset hvilke kager du bruger, skal den nok blive god. Det gode ved romkuglemassen er nemlig, at du bare smager den til efter egne præferencer.
+Studenterbrød er virkelig en lækker kage, hvis du ligger inde med kagerester, eller bare vil købe kager og smække denne sammen. Uanset hvilke kager du bruger, skal den nok blive god. Det gode ved [romkuglemassen](/opskrifter/romkugler/) er nemlig, at du bare smager den til efter egne præferencer.
 
 Jeg bruger marcipan i min romkugledej, fordi jeg synes det giver en virkelig god smag. Derudover anvender jeg altid kun ægte smør, en god hollandsk kakao og nogle gang romessens eller kaffe.
 
