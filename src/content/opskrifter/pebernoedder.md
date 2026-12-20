@@ -1,7 +1,7 @@
 ---
 title: "Pebernødder"
-metaDescription: "Hjemmelavede pebernødder med ingefær, kardemomme, nellike og hvid peber. Små sprøde julesmåkager, der er nemme at bage."
-excerpt: "Hjemmelavede pebernødder med ingefær, kardemomme, nellike og hvid peber."
+metaDescription: "Hjemmelavede pebernødder med kanel, ingefær, kardemomme, nellike og hvid peber. Små sprøde julesmåkager, der er nemme at bage."
+excerpt: "Hjemmelavede pebernødder med kanel, ingefær, kardemomme, nellike og hvid peber."
 publishedAt: 2026-11-22
 author: merve
 image:
@@ -26,6 +26,7 @@ ingredients:
       - { amount: 250, unit: "g", name: "mel" }
       - { amount: 125, unit: "g", name: "sukker" }
       - { amount: 0.5, unit: "tsk", name: "bagepulver" }
+      - { amount: 1.5, unit: "tsk", name: "kanel" }
       - { amount: 0.5, unit: "tsk", name: "ingefær" }
       - { amount: 0.5, unit: "tsk", name: "kardemomme" }
       - { amount: 0.25, unit: "tsk", name: "nellike" }
