@@ -38,6 +38,7 @@ const filterData = { "data-tid": tidsInterval(aktivTid(d)).id, "data-diaet": d.d
       width={stor ? 1200 : staaende ? 480 : 640}
       height={stor ? 900 : staaende ? 640 : 853}
       fit="cover"
+      quality={70}
       loading={doven ? "lazy" : "eager"}
       decoding="async"
       fetchpriority={prioritet ? "high" : undefined}
