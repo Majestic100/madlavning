@@ -33,7 +33,7 @@ ingredients:
       - { amount: 3, unit: "stk", name: "æggeblommer" }
       - { amount: 120, unit: "g", name: "sukker" }
       - { amount: 2, unit: "dl", name: "piskefløde" }
-      - { amount: 250, unit: "g", name: "mascarpone" }
+      - { amount: 250, unit: "g", name: "mascarpone", note: "gerne let tempereret, så den er nemmere at røre ud" }
   - group: "Til ladyfingers"
     items:
       - { amount: 20, unit: "stk", name: "ladyfingers", note: "ca. 1 pakke" }
@@ -46,11 +46,11 @@ instructions:
       - text: "Start med æblegrøden, så den kan køle af. Skræl æblerne, fjern kernehuset, og skær dem i små stykker."
       - text: "Flæk vaniljestangen, og skrab kornene ud. Kom æbler, sukker, vand, vaniljekorn, vaniljestang og kanel i en gryde."
       - text: "Lad det simre under låg, til æblerne er helt møre og koger ud til en grød. Tilsæt mere vand, hvis det bliver for tykt."
-      - text: "Fjern kanelstænger og vaniljestang, og lad grøden køle helt af."
+      - text: "Fjern kanelstænger og vaniljestang, og lad grøden køle helt af. Blend den, hvis du har lyst, eller brug den, som den er."
       - text: "Pisk æggeblommer og sukker godt luftigt. Tilføj mascarponen, og pisk den med."
       - text: "Pisk fløden til let skum, og vend det hele sammen."
       - text: "Rør sødmælk og vaniljesukker sammen. Tilsæt evt. kanel for mere kanelsmag."
-      - text: "Dyp ladyfingers i mælken, og saml din tiramisu i lag med ladyfingers, æblegrød og creme."
+      - text: "Dyp ladyfingers meget kort i mælken, og saml din tiramisu i lag med ladyfingers, æblegrød og creme."
       - text: "Sæt den på køl i mindst 4 timer, gerne natten over."
 related: [hindbaertiramisu, tiramisu, aeblekanelbarer, aeblekage]
 ---
