@@ -34,9 +34,12 @@ ingredients:
       - { amount: 120, unit: "g", name: "sukker" }
       - { amount: 2, unit: "dl", name: "piskefløde" }
       - { amount: 250, unit: "g", name: "mascarpone" }
-  - group: "Derudover"
+  - group: "Til ladyfingers"
     items:
       - { amount: 20, unit: "stk", name: "ladyfingers", note: "ca. 1 pakke" }
+      - { amount: 2, unit: "dl", name: "sødmælk" }
+      - { amount: 1, unit: "tsk", name: "vaniljesukker" }
+      - { amount: 1, unit: "tsk", name: "kanel" }
 instructions:
   - group: null
     steps:
@@ -46,12 +49,13 @@ instructions:
       - text: "Fjern kanelstænger og vaniljestang, og lad grøden køle helt af."
       - text: "Pisk æggeblommer og sukker godt luftigt. Tilføj mascarponen, og pisk den med."
       - text: "Pisk fløden til let skum, og vend det hele sammen."
-      - text: "Dyp ladyfingers i æblegrøden, og saml din tiramisu i lag med æblegrød og creme."
+      - text: "Rør sødmælk, vaniljesukker og kanel sammen."
+      - text: "Dyp ladyfingers i mælken, og saml din tiramisu i lag med ladyfingers, æblegrød og creme."
       - text: "Sæt den på køl i mindst 4 timer, gerne natten over."
 related: [hindbaertiramisu, tiramisu, aeblekanelbarer, aeblekage]
 ---
 
-Tiramisu med æble og kanel er den perfekte dessert til de kolde måneder. I stedet for kaffe dyppes ladyfingers i en æblegrød med vanilje og kanel, og det giver en dessert, der smager af jul.
+Tiramisu med æble og kanel er den perfekte dessert til de kolde måneder. I stedet for kaffe dyppes ladyfingers i mælk med vanilje og kanel, og lagene samles med en æblegrød med vanilje og kanel. Det giver en dessert, der smager af jul.
 
 Cremen er den samme som i min [friske tiramisu med hindbær](/opskrifter/hindbaertiramisu/), så har du lavet den, kender du allerede fremgangsmåden.
 
