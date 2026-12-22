@@ -1,6 +1,6 @@
 ---
 title: "Tiramisu med æble og kanel"
-metaDescription: "Tiramisu med hjemmelavet æblegrød med vanilje og kanel, cremet mascarponecreme og ladyfingers. En lun og hyggelig udgave til efterår og jul."
+metaDescription: "Tiramisu med hjemmelavet æblegrød med vanilje og kanel, cremet mascarponecreme og ladyfingers. En hyggelig udgave til efterår og jul."
 excerpt: "Tiramisu med æblegrød, vanilje og kanel i stedet for kaffe. Et godt alternativ til juleaften, også for dem, der ikke er til tiramisu."
 publishedAt: 2026-12-22
 author: merve
