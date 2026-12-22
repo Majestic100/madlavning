@@ -40,7 +40,7 @@ ingredients:
       - { amount: 2, unit: "dl", name: "sødmælk" }
       - { amount: 1, unit: "tsk", name: "vaniljesukker" }
       - { amount: 1, unit: "tsk", name: "kanel", note: "evt., for mere kanelsmag" }
-  - group: "Topping (vælg en)"
+  - group: "Topping (valgfri, vælg en)"
     items:
       - { amount: null, unit: null, name: "knuste brændte mandler" }
       - { amount: null, unit: null, name: "knuste pebernødder eller brunkager" }
@@ -57,7 +57,7 @@ instructions:
       - text: "Rør sødmælk og vaniljesukker sammen. Tilsæt evt. kanel for mere kanelsmag."
       - text: "Dyp ladyfingers meget kort i mælken, og saml din tiramisu i lag med ladyfingers, æblegrød og creme."
       - text: "Sæt den på køl i mindst 4 timer, gerne natten over."
-      - text: "Top lige før servering med knuste brændte mandler, knuste pebernødder eller brunkager eller karamelliserede æbletern. Æbletern steges i lidt smør, sukker og kanel og skal køle af, før de kommer på."
+      - text: "Top evt. lige før servering med knuste brændte mandler, knuste pebernødder eller brunkager eller karamelliserede æbletern. Æbletern steges i lidt smør, sukker og kanel og skal køle af, før de kommer på."
 related: [hindbaertiramisu, tiramisu, aeblekanelbarer, aeblekage]
 ---
 
@@ -69,4 +69,4 @@ Cremen er den samme som i min [friske tiramisu med hindbær](/opskrifter/hindbae
 
 Du kan bruge hele kanelstænger eller stødt kanel i æblegrøden. Stængerne giver en mildere smag, mens stødt kanel giver en mere tydelig kanelsmag.
 
-Så den ikke kun er creme på toppen, kan du drysse den med knuste [brændte mandler](/opskrifter/braendte-mandler/), som giver sprødhed og en skøn kanel-karamelsmag. Knuste [pebernødder](/opskrifter/pebernoedder/) eller brunkager er også julede og sprøde. Eller du kan stege små æbletern i lidt smør, sukker og kanel og lade dem køle af, så man kan se, hvad der gemmer sig i tiramisuen.
+Toppingen er valgfri, men vil du have mere end creme på toppen, kan du drysse den med knuste [brændte mandler](/opskrifter/braendte-mandler/), som giver sprødhed og en skøn kanel-karamelsmag. Knuste [pebernødder](/opskrifter/pebernoedder/) eller brunkager er også julede og sprøde. Eller du kan stege små æbletern i lidt smør, sukker og kanel og lade dem køle af, så man kan se, hvad der gemmer sig i tiramisuen.
