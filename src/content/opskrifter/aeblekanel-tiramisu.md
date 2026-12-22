@@ -1,12 +1,12 @@
 ---
 title: "Tiramisu med æble og kanel"
 metaDescription: "Tiramisu med hjemmelavet æblegrød med vanilje og kanel, cremet mascarponecreme og ladyfingers. En lun og hyggelig udgave til efterår og jul."
-excerpt: "Tiramisu med æblegrød, vanilje og kanel i stedet for kaffe. En hyggelig udgave til efteråret og julen."
+excerpt: "Tiramisu med æblegrød, vanilje og kanel i stedet for kaffe. Et godt alternativ til juleaften, også for dem, der ikke er til tiramisu."
 publishedAt: 2026-12-22
 author: merve
 image:
   src: ../../assets/opskrifter/aeblekanel-tiramisu.jpg
-  alt: "Tiramisu med æble og kanel i et fad med lag af kiks, æblegrød og mascarponecreme"
+  alt: "Tiramisu med æble og kanel i et dessertglas med en ske, foran et fad med mascarponecreme"
 prepTime: 40
 cookTime: 20
 waitTime: 240
@@ -55,7 +55,9 @@ instructions:
 related: [hindbaertiramisu, tiramisu, aeblekanelbarer, aeblekage]
 ---
 
-Tiramisu med æble og kanel er den perfekte dessert til de kolde måneder. I stedet for kaffe dyppes ladyfingers i mælk med vanilje og evt. lidt kanel, og lagene samles med en æblegrød med vanilje og kanel. Det giver en dessert, der smager af jul.
+Leder du efter en anderledes dessert til juleaften? Så er tiramisu med æble og kanel et godt alternativ. Den smager af jul og kan laves dagen før, så du har god tid på selve aftenen.
+
+Den er også perfekt til dem, der normalt ikke er til tiramisu, for der er hverken kaffe eller kakao i. I stedet dyppes ladyfingers i mælk med vanilje og evt. lidt kanel, og lagene samles med en æblegrød med vanilje og kanel.
 
 Cremen er den samme som i min [friske tiramisu med hindbær](/opskrifter/hindbaertiramisu/), så har du lavet den, kender du allerede fremgangsmåden.
 
