@@ -49,6 +49,10 @@ related: [cookies, cookie-cups-saltkaramel, cookiecups-pistacie]
 
 Jeg elsker en god tyk cookie, som er blød og snasket indeni og sprød i kanterne. Det er lige præcis, hvad den her cookie er. Den bliver ikke flad under bagning, men bevarer en god højde og en blød midte. Det gør den, fordi jeg bager den, mens den er frossen. Det er derfor vigtigt ikke at springe det trin over, når du laver denne opskrift.
 
-Da min mand skulle smage dem første gang, fik jeg ikke tallerkenen tilbage, fordi han mente, at han skulle spise resten. Og min svigerinde sagde, at den opskrift kunne jeg godt være stolt af. Det siger lidt om, hvor gode de er.
+Hvis du er mere til flade cookies, kan du prøve [denne opskrift](/opskrifter/cookies/) i stedet.
 
-Den er genial at have i fryseren, fordi den er lige til at bage, og så har jeg en dessert klar på 10 minutter. Særligt lun med vaniljeis.
+Da min mand skulle smage dem første gang, fik jeg ikke tallerkenen tilbage, fordi han mente, at han skulle spise resten, og han er ellers ikke så stor en kagegris, som jeg er. Min svigerinde sagde, at den opskrift kunne jeg godt være stolt af, da hun prøvede dem. Det siger lidt om, hvor gode de er.
+
+Jeg har altid en portion i fryseren, da den er genial, når kagelysten melder sig, fordi den er lige til at bage, og så har jeg en dessert klar på 10 minutter. Særligt lun med vaniljeis.
+
+Du kan tilføje nødder (hasselnødder er min favorit), guldkarameller eller et mix af lys og mørk chokolade til opskriften, hvis du har lyst. Tranebær kan sikkert også fungere fint deri.
