@@ -4,10 +4,10 @@
  * Et filnavn, der ikke findes, stopper buildet.
  */
 export const POPULAERE_OPSKRIFTER = [
+  "tykke-cookies",
   "gifler",
   "proteinaebleskiver",
   "chokoladeboller",
   "havregrynskugler",
   "surdejsaebleskiver",
-  "tykke-cookies",
 ];
