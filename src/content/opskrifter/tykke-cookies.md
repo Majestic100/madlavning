@@ -47,7 +47,7 @@ tips:
 related: [cookies, cookie-cups-saltkaramel, cookiecups-pistacie]
 ---
 
-Jeg elsker en god tyk cookie, som er blød og snasket indeni og sprød i kanterne. Det er lige præcis, hvad den her cookie er. Den bliver ikke flad under bagning, men bevarer en god højde og en blød midte.
+Jeg elsker en god tyk cookie, som er blød og snasket indeni og sprød i kanterne. Det er lige præcis, hvad den her cookie er. Den bliver ikke flad under bagning, men bevarer en god højde og en blød midte. Det gør den, fordi jeg bager den, mens den er frossen. Det er derfor vigtigt ikke at springe det trin over, når du laver denne opskrift.
 
 Da min mand skulle smage dem første gang, fik jeg ikke tallerkenen tilbage, fordi han mente, at han skulle spise resten. Og min svigerinde sagde, at den opskrift kunne jeg godt være stolt af. Det siger lidt om, hvor gode de er.
 
