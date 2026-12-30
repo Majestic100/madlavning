@@ -9,4 +9,5 @@ export const POPULAERE_OPSKRIFTER = [
   "chokoladeboller",
   "havregrynskugler",
   "surdejsaebleskiver",
+  "tykke-cookies",
 ];
