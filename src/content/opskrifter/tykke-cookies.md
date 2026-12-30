@@ -41,6 +41,7 @@ instructions:
       - text: "Vej dejen af til 8 store cookies på ca. 110 g, og form dem, så de ligner knoldede flødeboller. Det er vigtigt med en god højde, så de bliver godt tykke under bagningen."
       - text: "Frys dem ned, til de er helt frosne. Dette er vigtigt, for at cookien holder formen nogenlunde og forbliver lidt høj under bagning."
       - text: "Bag dem direkte fra frost ved 190 grader alm. ovn i ca. 10-12 minutter. De skal ud, når kanterne har taget farve, hvis du ønsker en blød midte."
+      - text: "Hvis de skal serveres lune med is, skal de afkøles lige akkurat nok til, at du kan flytte dem. Det er ca. 5 minutter. Velbekomme :)"
 tips:
   - "De er geniale at have på frost, fordi du nemt kan bage dem, når kagelysten opstår."
   - "Servér dem lune med vaniljeis."
