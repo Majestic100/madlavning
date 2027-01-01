@@ -41,7 +41,8 @@ instructions:
       - text: "Pisk æg og 3 dl af mælken sammen, og bland de tørre ingredienser i en anden skål."
       - text: "Pisk æggeblandingen i de tørre ingredienser lidt ad gangen, til dejen samler sig."
       - text: "Når dejen er rørt godt sammen, kommes surdejen i, og der blandes grundigt, til dejen er homogen. Tilsæt resten af mælken lidt ad gangen, hvis dejen er for tyk. Hvor meget du skal bruge, afhænger af, hvor fast en surdej du bager med."
-      - text: "Bag pandekagerne i smør ved middelhøj varme på en pande."
+      - text: "Varm panden op, til den er meget varm. Når du tror, den er varm nok, så vent 30 sekunder mere."
+      - text: "Bag pandekagerne i smør ved middelhøj varme. Jeg bager mine i ca. 45 sekunder på hver side."
 related: [surdejsbroed-med-sesam, pandekager, bananpandekager, surdejsaebleskiver]
 ---
 
