@@ -49,4 +49,4 @@ related: [surdejsbroed-med-sesam, pandekager, bananpandekager, surdejsaebleskive
 
 Jeg bikser jævnligt [pandekager](/opskrifter/pandekager/) sammen til mine børn, og denne gang tilføjede jeg surdejsrester og havremel. Havremelet gav pandekagerne en virkelig god smag.
 
-Så her er en opskrift på surdejspandekager, der ikke er spild af ingredienser. Har du ikke gang i en surdej endnu, så start med mit [nemme surdejsbrød](/opskrifter/surdejsbroed-med-sesam/).
+Så her er en opskrift på surdejspandekager, der ikke er spild af ingredienser.
