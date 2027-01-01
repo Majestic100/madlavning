@@ -29,7 +29,7 @@ ingredients:
       - { amount: 50, unit: "g", name: "havremel" }
       - { amount: 1, unit: "tsk", name: "vaniljeessens", note: "eller sukker" }
       - { amount: 3, unit: "stk", name: "æg" }
-      - { amount: 4, unit: "dl", name: "sødmælk" }
+      - { amount: 3, amountMax: 4, unit: "dl", name: "sødmælk" }
       - { amount: 0.5, unit: "spsk", name: "sukker" }
       - { amount: 1, unit: "knivspids", name: "salt" }
   - group: "Til stegning"
@@ -38,10 +38,12 @@ ingredients:
 instructions:
   - group: null
     steps:
-      - text: "Pisk æg og mælk sammen, og bland de tørre ingredienser i en anden skål."
+      - text: "Pisk æg og 3 dl af mælken sammen, og bland de tørre ingredienser i en anden skål."
       - text: "Pisk æggeblandingen i de tørre ingredienser lidt ad gangen, til dejen samler sig."
-      - text: "Når dejen er rørt godt sammen, kommes surdejen i, og der blandes grundigt, til dejen er homogen."
-      - text: "Bag pandekagerne i smør ved middelhøj varme på en pande."
+      - text: "Når dejen er rørt godt sammen, kommes surdejen i, og der blandes grundigt, til dejen er homogen. Tilsæt resten af mælken lidt ad gangen, hvis dejen er for tyk. Hvor meget du skal bruge, afhænger af, hvor fast en surdej du bager med."
+      - text: "Varm panden op, til den er meget varm. Når du tror, den er varm nok, så vent 30 sekunder mere."
+      - text: "Bag pandekagerne i smør ved middelhøj varme. Jeg bager mine i ca. 45 sekunder på hver side."
+      - text: "Servér pandekagerne lune med dit yndlingsfyld. Her er favoritten frisk citronsaft og sukker."
 related: [surdejsbroed-med-sesam, pandekager, bananpandekager, surdejsaebleskiver]
 ---
 
