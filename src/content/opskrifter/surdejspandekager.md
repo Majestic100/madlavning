@@ -26,7 +26,7 @@ ingredients:
     items:
       - { amount: 75, unit: "g", name: "surdejsrester" }
       - { amount: 50, unit: "g", name: "hvedemel" }
-      - { amount: 50, unit: "g", name: "havremel" }
+      - { amount: 50, unit: "g", name: "havremel", note: "eller almindeligt hvedemel, hvis du ikke har havremel" }
       - { amount: 1, unit: "tsk", name: "vaniljeessens", note: "eller sukker" }
       - { amount: 3, unit: "stk", name: "æg" }
       - { amount: 3, amountMax: 4, unit: "dl", name: "sødmælk" }
