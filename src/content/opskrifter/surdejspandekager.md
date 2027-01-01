@@ -47,6 +47,10 @@ instructions:
 related: [surdejsbroed-med-sesam, pandekager, bananpandekager, surdejsaebleskiver]
 ---
 
-Jeg bikser jævnligt [pandekager](/opskrifter/pandekager/) sammen til mine børn, og denne gang tilføjede jeg surdejsrester og havremel. Havremelet gav pandekagerne en virkelig god smag.
+Har du også altid en rest surdej stående i køleskabet? Så er de her pandekager en nem måde at få den brugt på.
 
-Så her er en opskrift på surdejspandekager, der ikke er spild af ingredienser.
+Jeg bikser jævnligt [pandekager](/opskrifter/pandekager/) sammen til mine børn, og en dag røg der både surdejsrester og havremel i dejen. Havremelet giver en virkelig god og fyldig smag, og børnene elsker dem.
+
+Hold lidt igen med mælken til at starte med. Nogle surdeje er fastere end andre, så det er forskelligt, hvor meget dejen skal have. Og giv panden tid til at blive rigtig varm, før du hælder den første pandekage på.
+
+Hjemme hos os spiser vi dem lune med frisk citronsaft og sukker. Bliver der nogle tilovers, kan de fryses med bagepapir imellem.
